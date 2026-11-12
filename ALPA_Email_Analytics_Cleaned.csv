@@ -1,330 +1,447 @@
 group_name,message,last_sent,sent,delivered%,opened%,clicked%,bounced%,opt_out%
-Alaska Airlines,123.45: Joint Venture Announcements,2026-09-29,4436,100.0,70.72,0.83,0.0,0.0
-Alaska Airlines,123.45: Negotiating Dates Set; Social Media,2026-10-12,4426,99.98,75.91,12.66,0.02,0.02
-West Jet Airlines,2026 - #40 - WJA MEC Update 9/25/2026,2026-09-25,2358,100.0,79.09,12.6,0.0,0.0
-West Jet Airlines,2026 - #41 - WJA MEC Update 10/8/2026,2026-10-14,2358,100.0,78.33,1.99,0.0,0.0
-Air Canada,ACA Pension Committee Update - October 2026,2026-10-05,5607,100.0,75.67,1.89,0.0,0.04
-Air Canada,ACA Scheduling and Pay Claims - 900 Hr,2026-10-07,5609,99.98,77.32,2.75,0.02,0.0
-Air Canada,ACA Training and Standards Update - Oct 2026,2026-10-20,5618,99.98,64.59,0.23,0.02,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/07/2026,2026-10-07,301,100.0,73.09,0.0,0.0,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/09/2026,2026-10-09,304,100.0,71.71,9.87,0.0,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/19/2026,2026-10-19,304,99.67,61.39,0.99,0.33,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/20/2026,2026-10-20,306,100.0,60.46,10.46,0.0,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 9/24/2026,2026-09-24,297,100.0,72.05,0.34,0.0,0.0
-Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 9/28/2026,2026-09-28,296,100.0,72.3,20.61,0.0,0.0
-ALPA National,Air Line Pilot October 2026,2026-10-16,87950,99.86,52.77,1.39,0.14,0.09
-Amerijet Airlines,AJT Dispatch 10.9.26 - NC Update,2026-10-09,173,100.0,67.05,8.67,0.0,0.0
-Amerijet Airlines,AJT MEC Alert 9.24.26 - Company Credit Card Policy,2026-09-24,176,99.43,68.0,1.71,0.57,0.57
-ALPA National,AND for Friday October 16 2026,2026-10-16,47592,99.99,51.34,2.77,0.01,0.05
-ALPA National,AND for Friday October 2 2026,2026-10-02,47546,99.99,53.37,2.78,0.01,0.06
-ALPA National,AND for Friday October 9 2026,2026-10-09,47599,99.97,53.44,2.33,0.03,0.07
-ALPA National,AND for Friday September 25 2026,2026-09-25,47574,99.98,53.69,2.59,0.02,0.03
-ALPA National,AND for Monday October 5 2026,2026-10-05,47517,99.98,54.21,2.75,0.02,0.07
-ALPA National,AND for Monday September 21 2026,2026-09-21,47588,99.99,54.67,1.75,0.01,0.08
-ALPA National,AND for Monday September 28 2026,2026-09-28,47568,99.99,54.21,2.18,0.01,0.06
-ALPA National,AND for Thursday October 1 2026,2026-10-01,47512,99.99,54.11,2.55,0.01,0.06
-ALPA National,AND for Thursday October 15 2026,2026-10-15,47559,99.99,51.04,2.32,0.01,0.04
-ALPA National,AND for Thursday October 8 2026,2026-10-08,47462,99.99,53.2,2.28,0.01,0.05
-ALPA National,AND for Thursday September 24 2026,2026-09-24,47541,99.97,53.14,1.94,0.03,0.07
-ALPA National,AND for Tuesday October 13 2026,2026-10-13,47573,99.99,52.13,2.54,0.01,0.05
-ALPA National,AND for Tuesday October 6 2026,2026-10-06,47497,99.99,53.28,1.88,0.01,0.05
-ALPA National,AND for Tuesday September 22 2026,2026-09-22,47573,99.99,54.53,2.6,0.01,0.03
-ALPA National,AND for Tuesday September 29 2026,2026-09-29,47553,99.99,53.94,3.8,0.01,0.06
-ALPA National,AND for Wednesday October 14 2026,2026-10-14,47552,99.98,51.75,2.42,0.02,0.05
-ALPA National,AND for Wednesday October 7 2026,2026-10-07,47479,99.99,53.37,2.27,0.01,0.05
-ALPA National,AND for Wednesday September 23 2026,2026-09-23,47564,99.98,54.09,2.3,0.02,0.02
-ALPA National,AND for Wednesday September 30 2026,2026-09-30,47528,99.99,52.96,2.42,0.01,0.05
-Air Wisconsin (Custodianship),ARW Chair Letter 10.9.26 - Company Meetings Update,2026-10-09,350,100.0,69.14,2.57,0.0,0.0
-Air Wisconsin (Custodianship),ARW FOQA Update 10.7.26 - FOQA Hot Topics,2026-10-08,349,100.0,77.36,3.15,0.0,0.0
-Air Transport Int'l,ATI - 24 Hour Overnight - The Red Herring of rest,2026-09-23,518,100.0,72.2,1.93,0.0,0.0
-Air Transport Int'l,ATI - Hotline 093026,2026-09-30,517,100.0,74.08,2.71,0.0,0.0
-Air Transport Int'l,ATI -- Hotline 10142026,2026-10-14,517,100.0,70.99,8.12,0.0,0.0
-Air Transport Int'l,ATI Statement - In Memory of Wayne Klocke,2026-10-06,517,100.0,71.76,2.13,0.0,0.0
-ALPA National,Aviation News Digest for Monday October 19 2026,2026-10-19,47552,99.99,50.9,3.71,0.01,0.04
-Air Canada,Avichat Update,2026-09-25,5617,99.96,74.03,3.35,0.04,0.02
-Air Transat,Avis de décès / Notice of Passing,2026-10-10,783,100.0,83.65,2.17,0.0,0.0
-PSA Airlines,Bid Package - November 2026,2026-10-07,2211,100.0,74.22,0.68,0.0,0.0
-Endeavor Air,CAP Update - 26-07,2026-10-16,1852,100.0,75.54,18.41,0.0,0.0
-Delta,Capitol Hill Brief 26-=01,2026-09-23,17049,99.99,68.41,0.5,0.01,0.01
-Hawaiian,CCT: Freight Pilot Commuter Flight Allowance,2026-10-08,1199,100.0,72.23,1.25,0.0,0.0
-PSA Airlines,Chairman's Update - 10/2/2026,2026-10-02,2211,100.0,76.12,2.08,0.0,0.05
-PSA Airlines,Chairman's Update - 9/25/2026,2026-09-25,2188,100.0,73.49,0.41,0.0,0.0
-Cargo Jet,CJT CASC Update 9/22/2026,2026-09-22,536,100.0,76.31,0.93,0.0,0.0
-Cargo Jet,CJT MEC Update 10/5/2026,2026-10-05,536,100.0,73.13,1.31,0.0,0.0
-Cargo Jet,CJT MEC Update 10/9/2026,2026-10-09,534,100.0,64.23,0.37,0.0,0.0
-Cargo Jet,CJT Pilot Assistance Update 10/7/2026,2026-10-07,538,100.0,72.3,0.93,0.0,0.0
-Cargo Jet,CJT PPS Update 10/15/2026,2026-10-16,541,100.0,68.58,8.87,0.0,0.0
-Cargo Jet,CJT Security Committee Update 9/29/2026,2026-09-29,536,100.0,67.72,0.93,0.0,0.0
-Kalitta Air,CKS CASC Update Sept. 27 2026 - Sept 2026 Update,2026-09-27,1000,100.0,72.4,0.4,0.0,0.1
-Kalitta Air,CKS Grievance 9.26.26 - Hostile Area Late Home,2026-09-26,998,100.0,71.14,0.3,0.0,0.1
-Kalitta Air,CKS Grievance 9.26.26 - Hostile Area Late Home MOU,2026-09-26,998,100.0,63.73,0.7,0.0,0.1
-Kalitta Air,CKS MEC Update 10.16.26 - Carry-In Day Arbitration,2026-10-16,990,100.0,73.74,0.51,0.0,0.0
-Kalitta Air,CKS MEC Update 10.2.26 - Message From the Chair,2026-10-02,997,99.9,74.8,0.9,0.1,0.1
-Kalitta Air,CKS MEC Update 10.9.26 - Chair's Message,2026-10-09,989,99.9,70.34,1.82,0.1,0.0
-Kalitta Air,CKS MEC Update 9.25.26 - Negots Comms and Safety,2026-09-25,998,100.0,69.34,0.8,0.0,0.1
-Calm Air,CMA MEC UPDATE 10/09/2026,2026-10-09,184,100.0,66.3,0.0,0.0,0.0
-Calm Air,CMA MEC UPDATE 9/28/2026,2026-09-28,179,100.0,63.69,0.56,0.0,0.0
-CommuteAir,CMT Contrail 10.13.26 - MEC Mtg Location Change,2026-10-13,364,100.0,53.57,4.4,0.0,0.0
-Piedmont,CMT Contrail 9.29.26 - LOA 5 EO LOAs 6 & 7,2026-09-29,366,100.0,69.67,8.2,0.0,0.0
-CommuteAir,CMT Contrail 9.29.26 - LOA 5 EO LOAs 6 & 7 (copy),2026-09-29,365,100.0,66.03,7.4,0.0,0.0
-CommuteAir,CMT NC Update 9.21.26 - LOA 5 E&O and LOA 6,2026-09-21,365,100.0,65.21,1.37,0.0,0.0
-CommuteAir,CMT NC Update 9.21.26 - LOA 7,2026-09-21,365,100.0,64.11,1.1,0.0,0.0
-CommuteAir,CMT Scheduling 10.3.26 - 2027 Vacation Bid Open,2026-10-03,365,100.0,63.84,1.1,0.0,0.0
-CommuteAir,CMT Scheduling 10.6.26 - Nov. Bid Package Avail,2026-10-06,365,100.0,70.41,1.64,0.0,0.0
-Delta,Delta MEC Training PUB Event - September 30 2026,2026-09-29,3446,100.0,68.95,0.44,0.0,0.0
-Delta,Delta Pilot Network ATL Training PUB Oct. 14 2026,2026-10-13,3516,100.0,67.38,0.34,0.0,0.0
-Endeavor Air,EDV - Final Award 26-08,2026-10-09,1854,100.0,59.55,27.4,0.0,0.05
-Endeavor Air,EDV - Initial Award 08-26,2026-10-02,1863,99.89,76.09,26.54,0.11,0.0
-Endeavor Air,EDV - November Regular Bid 2026,2026-10-11,1854,100.0,50.16,0.7,0.0,0.0
-Endeavor Air,EDV - Vacancy Notice 26-09,2026-10-13,1854,100.0,73.84,25.35,0.0,0.0
-Endeavor Air,EDV Hotline 260925,2026-09-25,1854,99.95,75.88,4.43,0.05,0.0
-Endeavor Air,EDV Hotline 261002,2026-10-02,1862,99.89,52.74,8.76,0.11,0.05
-Endeavor Air,EDV Hotline 261009,2026-10-09,1855,100.0,72.78,1.99,0.0,0.0
-Endeavor Air,EDV Hotline 261016,2026-10-16,1852,100.0,69.01,0.76,0.0,0.0
-Endeavor Air,EDV: PBS Hotline Early Bid 261004,2026-10-04,1862,99.89,72.15,5.22,0.11,0.05
-Envoy Air,ENY-AP-01 – Chairman Welcome,2026-10-14,47,100.0,95.74,2.13,0.0,2.13
-Envoy Air,ENY-AP-02 – Successful Training,2026-10-19,69,100.0,79.71,4.35,0.0,1.45
-Envoy Air,ENY-AP-03 – Simulator Tips,2026-10-19,60,100.0,81.67,0.0,0.0,0.0
-Envoy Air,ENY-AP-04 - IOE Tips and Tricks,2026-10-19,61,100.0,83.61,0.0,0.0,3.28
-Envoy Air,ENY-AP-05 - ALPA Services Available,2026-10-19,65,100.0,72.31,3.08,0.0,1.54
-Envoy Air,ENY-AP-06 – Local ALPA Structure,2026-10-12,51,100.0,86.27,15.69,0.0,1.96
-Envoy Air,ENY-AP-07 – ALPA National Structure,2026-10-19,64,100.0,76.56,0.0,0.0,1.56
-Envoy Air,ENY-AP-08 – Understanding Pay on Reserve,2026-10-12,38,100.0,81.58,0.0,0.0,0.0
-Envoy Air,ENY-AP-09 – Volunteer!,2026-10-19,59,100.0,83.05,0.0,0.0,0.0
-Envoy Air,ENY: AA Flow Timeline Update 10.05.26,2026-10-05,2545,100.0,77.01,0.59,0.0,0.0
-Envoy Air,ENY: All Pilot Call Recap,2026-09-21,2543,99.96,76.16,0.83,0.04,0.04
-Envoy Air,ENY: Annual Vacation Bidding 10.12.26,2026-10-12,2577,100.0,73.77,4.04,0.0,0.04
-Envoy Air,ENY: Coming Soon! ENY Trading Cards,2026-10-16,2573,100.0,75.86,0.74,0.0,0.0
-Envoy Air,ENY: From the Chair PSP 10.07.26,2026-10-07,2546,100.0,84.17,0.67,0.0,0.0
-Envoy Air,ENY: MEC Update: AA Flow December Update 09.24.26,2026-09-24,2548,100.0,78.14,4.0,0.0,0.0
-Envoy Air,ENY: Meeting Notice: Upcoming Oct Meeting & Elex,2026-10-16,2572,100.0,65.98,0.39,0.0,0.0
-Envoy Air,ENY: PBS Committee: November Bid Results,2026-10-20,2573,100.0,67.35,1.09,0.0,0.08
-Envoy Air,ENY: PBS: Do I Need Multiple Pairing Bid Groups?,2026-10-10,2578,100.0,77.27,3.49,0.0,0.04
-Envoy Air,ENY: Remembering Wayne Klocke,2026-10-05,2545,100.0,71.98,0.43,0.0,0.0
-Envoy Air,ENY: September 2026 Vacancy Bidding Results,2026-09-23,2550,100.0,76.82,0.78,0.0,0.08
-Envoy Air,ENY: The Line Check October 2026,2026-10-15,2574,100.0,74.71,6.37,0.0,0.0
-ALPA National,FastRead National - 09/24/2026,2026-09-24,70316,99.98,67.2,1.67,0.02,0.04
-ALPA National,FastRead National - 10/01/2026,2026-10-01,70351,99.98,60.7,1.72,0.02,0.03
-ALPA National,FastRead National - 10/08/2026,2026-10-08,70336,99.98,64.37,3.04,0.02,0.02
-ALPA National,FastRead National - 10/15/2026,2026-10-15,70479,99.98,60.24,0.64,0.02,0.02
-Hawaiian,Fatigue: Writing Fatigue Reports,2026-09-30,1203,100.0,76.06,0.75,0.0,0.0
-FedEx Express,FDX MEC FastRead - 10/14/26,2026-10-14,4775,99.98,70.61,0.65,0.02,0.02
-FedEx Express,FDX MEC FastRead - 10/8/26,2026-10-08,4795,100.0,74.47,18.54,0.0,0.0
-FedEx Express,FDX MEC FastRead: Online Survey - 10/19/26,2026-10-19,4763,99.98,65.16,3.42,0.02,0.0
-FedEx Express,FDX MEC FastRead: Web Survey - 9/28/26,2026-09-28,4792,99.98,75.66,3.65,0.02,0.0
-Frontier Airlines,FFT - Open Climb #15 - Contract 203,2026-09-21,27,100.0,74.07,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #16 - ALPA Overview,2026-10-12,27,100.0,66.67,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #17 - Check in with Mentor,2026-10-05,17,100.0,94.12,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #19 - ALPA P4P Information,2026-09-28,36,100.0,66.67,0.0,0.0,2.78
-Frontier Airlines,FFT - Open Climb #20 - Contract 303,2026-10-19,70,100.0,70.0,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #21 - ALPA PPS Is here for You!,2026-10-19,36,100.0,61.11,2.78,0.0,0.0
-Frontier Airlines,FFT - Open Climb #22 - Contract 204,2026-10-19,28,100.0,78.57,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #3 - Engage your Mentor,2026-09-21,35,100.0,77.14,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #4 - New Hire,2026-09-28,35,100.0,85.71,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #5 - New Hire,2026-09-30,35,100.0,80.0,8.57,0.0,2.86
+West Jet Airlines,#46 - WJA MEC Update 10/30/2026,2026-10-30,2363,100.0,77.32,11.09,0.0,0.0
+Alaska Airlines,123.45: ALA & HAL MECs Approve Tentative Agreement,2026-11-10,4411,100.0,84.65,65.74,0.0,0.02
+Alaska Airlines,123.45: Board of Directors Recap,2026-10-29,4418,99.98,68.62,0.41,0.02,0.0
+Alaska Airlines,123.45: Negotiating Dates Set; Social Media,2026-10-12,4426,99.98,78.15,12.86,0.02,0.02
+West Jet Airlines,2026 - #41 - WJA MEC Update 10/8/2026,2026-10-14,2358,100.0,80.53,2.04,0.0,0.0
+West Jet Airlines,2026-#45-WJA SPSC Update 10/27/2026,2026-10-28,2365,99.92,76.56,0.97,0.08,0.0
+Air Canada,ACA Pension Committee Update - October 2026,2026-10-05,5607,100.0,76.32,1.91,0.0,0.04
+Air Canada,ACA Pilot Report - November 2,2026-11-02,5629,100.0,64.58,7.66,0.0,0.0
+Air Canada,ACA Pilot Report - October 21,2026-10-21,5631,100.0,59.69,11.26,0.0,0.0
+Air Canada,ACA Scheduling and Pay Claims - 900 Hr,2026-10-07,5609,99.98,78.21,2.92,0.02,0.0
+Air Canada,ACA Training and Standards Update - Oct 2026,2026-10-20,5618,99.98,77.09,0.27,0.02,0.0
+Air Inuit,AIE - Programme de soutien aux pilotes (PPS),2026-10-30,304,100.0,71.38,2.3,0.0,0.0
+Air Inuit,AIE – Rappel du CEP / MEC Reminder – 10/26/2026,2026-10-26,304,100.0,70.07,12.17,0.0,0.0
+Air Inuit,AIE Assurances et Avantages/ Benefits & Insurance,2026-11-05,302,100.0,73.18,23.18,0.0,0.0
+Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/07/2026,2026-10-07,301,100.0,73.42,0.0,0.0,0.0
+Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/09/2026,2026-10-09,304,100.0,72.37,9.87,0.0,0.0
+Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/19/2026,2026-10-19,304,99.67,65.02,1.32,0.33,0.0
+Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/27/2026,2026-10-27,304,100.0,67.43,1.32,0.0,0.0
+Air Inuit,AIE Mise à Jour du CEP/ MEC Update - 10/29/2026,2026-10-29,302,100.0,73.18,0.0,0.0,0.0
+ALPA National,Air Line Pilot October 2026,2026-10-16,87950,99.86,54.98,1.46,0.14,0.12
+Amerijet Airlines,AJT Dispatch 10.9.26 - NC Update,2026-10-09,173,100.0,69.94,9.25,0.0,0.0
+ALPA National,AND for Friday November 6 2026,2026-11-06,47669,99.99,53.04,2.32,0.01,0.07
+ALPA National,AND for Friday October 16 2026,2026-10-16,47592,99.99,53.5,2.83,0.01,0.09
+ALPA National,AND for Friday October 2 2026,2026-10-02,47546,99.99,53.97,2.79,0.01,0.06
+ALPA National,AND for Friday October 9 2026,2026-10-09,47599,99.97,54.4,2.35,0.03,0.08
+ALPA National,AND for Monday November 2 2026,2026-11-02,47569,99.99,54.31,1.84,0.01,0.07
+ALPA National,AND for Monday November 9 2026,2026-11-09,47655,99.98,53.48,2.65,0.02,0.05
+ALPA National,AND for Monday October 26 2026,2026-10-26,47622,99.99,54.34,2.9,0.01,0.1
+ALPA National,AND for Monday October 5 2026,2026-10-05,47517,99.98,54.93,2.76,0.02,0.07
+ALPA National,AND for Thursday November 5 2026,2026-11-05,47623,99.98,52.68,2.43,0.02,0.05
+ALPA National,AND for Thursday October 15 2026,2026-10-15,47559,99.99,53.29,2.36,0.01,0.08
+ALPA National,AND for Thursday October 22 2026,2026-10-22,47626,99.98,53.9,2.3,0.02,0.07
+ALPA National,AND for Thursday October 29 2026,2026-10-29,47619,99.98,54.13,2.62,0.02,0.08
+ALPA National,AND for Thursday October 8 2026,2026-10-08,47462,99.99,54.15,2.29,0.01,0.06
+ALPA National,AND for Tuesday November 10 2026,2026-11-10,47644,99.98,49.98,2.89,0.02,0.04
+ALPA National,AND for Tuesday November 3 2026,2026-11-03,47552,99.98,52.99,1.95,0.02,0.02
+ALPA National,AND for Tuesday October 13 2026,2026-10-13,47573,99.99,54.5,2.57,0.01,0.07
+ALPA National,AND for Tuesday October 27 2026,2026-10-27,47625,99.99,53.63,1.49,0.01,0.08
+ALPA National,AND for Tuesday October 6 2026,2026-10-06,47497,99.99,54.11,1.89,0.01,0.06
+ALPA National,AND for Wednesday November 4 2026,2026-11-04,47531,99.98,52.15,2.21,0.02,0.05
+ALPA National,AND for Wednesday October 14 2026,2026-10-14,47552,99.98,53.83,2.44,0.02,0.07
+ALPA National,AND for Wednesday October 21 2026,2026-10-21,47583,99.99,54.78,2.77,0.01,0.07
+ALPA National,AND for Wednesday October 7 2026,2026-10-07,47479,99.99,54.18,2.29,0.01,0.07
+Air Wisconsin (Custodianship),ARW Chair Letter 10.9.26 - Company Meetings Update,2026-10-09,350,100.0,70.57,2.57,0.0,0.0
+Air Wisconsin (Custodianship),ARW Chair Message 10.30.26 - Co Meetings Update,2026-10-30,354,100.0,76.84,1.98,0.0,0.28
+Air Wisconsin (Custodianship),ARW FOQA Update 10.7.26 - FOQA Hot Topics,2026-10-08,349,100.0,80.23,3.72,0.0,0.0
+Air Transport Int'l,ATI - CIRP Program,2026-11-03,519,100.0,69.36,1.93,0.0,0.0
+Air Transport Int'l,ATI - Election Results and MEC Election Timeline,2026-11-06,519,100.0,65.7,1.93,0.0,0.0
+Air Transport Int'l,ATI - Hotline 10282026,2026-10-28,525,100.0,70.48,7.05,0.0,0.0
+Air Transport Int'l,ATI - PPS Reminder,2026-11-03,519,100.0,67.82,2.12,0.0,0.0
+Air Transport Int'l,ATI - Veterans Day,2026-11-11,519,100.0,43.93,0.77,0.0,0.0
+Air Transport Int'l,ATI -- Hotline 10142026,2026-10-14,517,100.0,74.85,8.7,0.0,0.0
+Air Transport Int'l,ATI Statement - In Memory of Wayne Klocke,2026-10-06,517,100.0,73.11,2.13,0.0,0.19
+ALPA National,Aviation News Digest for Friday October 23 2026,2026-10-23,47637,99.99,53.89,2.58,0.01,0.09
+ALPA National,Aviation News Digest for Friday October 30 2026,2026-10-30,47625,99.99,53.66,3.83,0.01,0.09
+ALPA National,Aviation News Digest for Monday October 19 2026,2026-10-19,47552,99.99,54.75,3.94,0.01,0.08
+Air Transat,Avis de décès / Notice of Passing,2026-10-10,783,100.0,84.42,2.17,0.0,0.0
+PSA Airlines,Bid Package - November 2026,2026-10-07,2211,100.0,75.8,0.68,0.0,0.0
+Endeavor Air,CAP Update - 26-07,2026-10-16,1852,100.0,77.48,19.49,0.0,0.0
+Hawaiian,CCT: Freight Pilot Commuter Flight Allowance,2026-10-08,1199,100.0,73.06,1.25,0.0,0.0
+PSA Airlines,Chairman's Update - 10/2/2026,2026-10-02,2211,100.0,76.8,2.08,0.0,0.05
+Piedmont,CIRP Support Available,2026-11-03,929,100.0,73.41,2.05,0.0,0.22
+Cargo Jet,CJT MEC Update  10/26/2026,2026-10-26,535,100.0,71.78,0.93,0.0,0.0
+Cargo Jet,CJT MEC Update 10/5/2026,2026-10-05,536,100.0,73.69,1.31,0.0,0.0
+Cargo Jet,CJT MEC Update 10/9/2026,2026-10-09,534,100.0,64.98,0.37,0.0,0.0
+Cargo Jet,CJT MEC Update 11/11/2026 - Remembrance Day,2026-11-11,533,100.0,60.04,0.19,0.0,0.0
+Cargo Jet,CJT MEC Update 11/2/2026,2026-11-02,534,100.0,69.29,1.12,0.0,0.0
+Cargo Jet,CJT Message From the Chair - 10/22/2026,2026-10-23,536,100.0,72.57,0.75,0.0,0.0
+Cargo Jet,CJT Pilot Assistance Update 10/7/2026,2026-10-07,538,100.0,73.05,0.93,0.0,0.0
+Cargo Jet,CJT PPS Update 10/15/2026,2026-10-16,541,100.0,70.79,9.06,0.0,0.18
+Kalitta Air,CKS From the Chair 11.11.26 - Veterans Day Message,2026-11-11,976,100.0,54.92,0.51,0.0,0.0
+Kalitta Air,CKS MEC Update 10.16.26 - Carry-In Day Arbitration,2026-10-16,990,100.0,75.35,0.51,0.0,0.1
+Kalitta Air,CKS MEC Update 10.2.26 - Message From the Chair,2026-10-02,997,99.9,76.1,0.9,0.1,0.1
+Kalitta Air,CKS MEC Update 10.23.26 - Unity,2026-10-23,989,100.0,77.35,1.31,0.0,0.2
+Kalitta Air,CKS MEC Update 10.30.26 - BOD Meeting Recap,2026-10-30,977,100.0,75.13,1.74,0.0,0.0
+Kalitta Air,CKS MEC Update 10.9.26 - Chair's Message,2026-10-09,989,99.9,71.15,1.92,0.1,0.0
+Kalitta Air,CKS MEC Update 11.6.26 - Message From the MEC,2026-11-06,977,100.0,73.9,1.64,0.0,0.0
+Calm Air,CMA MEC UPDATE 10/09/2026,2026-10-09,184,100.0,67.39,0.54,0.0,0.0
+Calm Air,CMA MEC Update 10/28/2026,2026-10-28,182,100.0,71.98,4.95,0.0,0.0
+Calm Air,CMA MEC Update 10/30/2026,2026-10-30,182,100.0,73.63,0.0,0.0,0.0
+Calm Air,CMA MEC Update 11/6/26,2026-11-06,182,100.0,58.24,1.1,0.0,0.0
+CommuteAir,CMT COMMUNIQUE - 100326,2026-11-03,360,100.0,66.94,0.83,0.0,0.0
+CommuteAir,CMT Contrail 10.13.26 - MEC Mtg Location Change,2026-10-13,364,100.0,56.59,6.87,0.0,0.0
+CommuteAir,CMT Contrail 10.27.26 - MEC Meeting Recap,2026-10-27,360,100.0,66.94,4.72,0.0,0.0
+CommuteAir,CMT Contrail 11.10.26 - R&I Update,2026-11-10,355,100.0,58.03,6.2,0.0,0.0
+CommuteAir,CMT Scheduling 10.3.26 - 2027 Vacation Bid Open,2026-10-03,365,100.0,64.66,1.1,0.0,0.0
+CommuteAir,CMT Scheduling 10.6.26 - Nov. Bid Package Avail,2026-10-06,365,100.0,70.68,1.64,0.0,0.0
+CommuteAir,CMT Scheduling Update 11.6.26 - Dec Bid Packet,2026-11-06,356,100.0,66.29,1.69,0.0,0.0
+Hawaiian,CORRECTION: MEC Update: November 1 2026,2026-11-01,1195,99.92,80.57,3.52,0.08,0.0
+Alaska Airlines,December 2026 Scheduling Update,2026-10-31,3266,100.0,77.16,34.87,0.0,0.0
+FedEx Express,December 2026 SIG Notes - 11/6/26,2026-11-06,4764,100.0,75.59,35.58,0.0,0.02
+Delta,Delta Pilot Network ATL Training PUB Oct. 14 2026,2026-10-13,3516,100.0,69.51,0.34,0.0,0.0
+Endeavor Air,EDV - 26-09 Initial Award,2026-10-29,1865,99.95,74.41,28.27,0.05,0.0
+Endeavor Air,EDV - Final Award 26-08,2026-10-09,1854,100.0,60.57,27.62,0.0,0.05
+Endeavor Air,EDV - Initial Award 08-26,2026-10-02,1862,99.89,76.45,26.67,0.11,0.0
+Endeavor Air,EDV - MEC Meeting Day One 261021,2026-10-21,1857,100.0,70.38,0.43,0.0,0.0
+Endeavor Air,EDV - November Regular Bid 2026,2026-10-11,1854,100.0,51.62,0.7,0.0,0.0
+Endeavor Air,EDV - PBS Hotline December Early Bid 2026,2026-11-04,1867,99.89,57.1,1.02,0.11,0.11
+Endeavor Air,EDV - R&I Open Enrollment,2026-11-06,1843,99.89,67.52,0.49,0.11,0.0
+Endeavor Air,EDV - Special Update FFL,2026-11-05,1865,99.89,56.84,0.75,0.11,0.0
+Endeavor Air,EDV - Vacancy Notice 26-09,2026-10-13,1854,100.0,75.78,25.89,0.0,0.0
+Endeavor Air,EDV Final Award 26-09,2026-11-06,1842,99.89,70.87,25.0,0.11,0.0
+Endeavor Air,EDV Hotline 261002,2026-10-02,1862,99.89,53.92,8.87,0.11,0.05
+Endeavor Air,EDV Hotline 261009,2026-10-09,1855,100.0,74.02,2.37,0.0,0.0
+Endeavor Air,EDV Hotline 261016,2026-10-16,1852,100.0,71.49,0.86,0.0,0.0
+Endeavor Air,EDV Hotline 261023,2026-10-23,1857,100.0,71.14,0.97,0.0,0.05
+Endeavor Air,EDV Hotline 261030,2026-10-30,1868,99.95,75.09,12.53,0.05,0.0
+Endeavor Air,EDV Hotline 261106,2026-11-06,1844,99.89,68.46,2.71,0.11,0.0
+Endeavor Air,EDV PBS Early Bid Correction Comm,2026-11-04,1866,99.89,71.57,0.48,0.11,0.0
+Endeavor Air,EDV PBS Hotline: November 11 2026,2026-11-11,1848,100.0,65.04,1.35,0.0,0.05
+Endeavor Air,EDV Special Update MEC Meeting Recap Day Two,2026-10-22,1854,100.0,69.15,0.32,0.0,0.0
+Endeavor Air,EDV: PBS Hotline Early Bid 261004,2026-10-04,1862,99.89,72.96,5.22,0.11,0.05
+Envoy Air,ENY MEC Update 11.11.26 - Veterans Day Message,2026-11-11,2549,99.92,63.37,0.24,0.08,0.0
+Envoy Air,ENY News Blast 11.5.26 - PSP PDT PSA Updates,2026-11-05,2616,99.96,68.68,0.34,0.04,0.15
+Envoy Air,ENY PBS Update 11.10.26 - Nov. PBS Office Hours,2026-11-10,2603,100.0,69.38,1.38,0.0,0.04
+Envoy Air,ENY-AP-01 – Chairman Welcome,2026-11-06,108,100.0,91.67,1.85,0.0,0.93
+Envoy Air,ENY-AP-02 – Successful Training,2026-11-02,84,100.0,78.57,4.76,0.0,1.19
+Envoy Air,ENY-AP-03 – Simulator Tips,2026-11-02,69,100.0,79.71,0.0,0.0,0.0
+Envoy Air,ENY-AP-04 - IOE Tips and Tricks,2026-11-02,61,100.0,85.25,1.64,0.0,3.28
+Envoy Air,ENY-AP-05 - ALPA Services Available,2026-11-02,72,100.0,76.39,4.17,0.0,1.39
+Envoy Air,ENY-AP-06 – Local ALPA Structure,2026-11-09,72,100.0,79.17,12.5,0.0,1.39
+Envoy Air,ENY-AP-07 – ALPA National Structure,2026-11-02,65,100.0,75.38,0.0,0.0,1.54
+Envoy Air,ENY-AP-08 – Understanding Pay on Reserve,2026-11-09,69,100.0,84.06,0.0,0.0,0.0
+Envoy Air,ENY-AP-09 – Volunteer!,2026-11-02,61,100.0,88.52,0.0,0.0,0.0
+Envoy Air,ENY: 2025 Dues Reconciliation,2026-11-03,2595,99.92,74.01,0.27,0.08,0.0
+Envoy Air,ENY: AA Flow Timeline Update 10.05.26,2026-10-05,2545,100.0,77.56,0.59,0.0,0.0
+Envoy Air,ENY: Annual Vacation Bidding 10.12.26,2026-10-12,2577,100.0,76.17,4.38,0.0,0.08
+Envoy Air,ENY: Coming Soon! ENY Trading Cards,2026-10-16,2573,100.0,78.31,0.82,0.0,0.04
+Envoy Air,ENY: From the Chair PSP 10.07.26,2026-10-07,2546,100.0,84.88,0.67,0.0,0.04
+Envoy Air,ENY: From the Chair: Farewell,2026-11-02,2595,99.96,69.12,0.31,0.04,0.04
+Envoy Air,ENY: MEC Chair Election,2026-10-23,2602,99.96,71.55,0.62,0.04,0.12
+Envoy Air,ENY: Meeting Notice: Upcoming Oct Meeting & Elex,2026-10-16,2572,100.0,68.27,0.43,0.0,0.04
+Envoy Air,ENY: October MEC Meeting Recap,2026-10-29,2603,99.96,70.22,0.54,0.04,0.04
+Envoy Air,ENY: PBS Committee: November Bid Results,2026-10-20,2573,100.0,75.9,1.71,0.0,0.12
+Envoy Air,ENY: PBS: Do I Need Multiple Pairing Bid Groups?,2026-10-10,2578,100.0,78.2,3.57,0.0,0.08
+Envoy Air,ENY: Remembering Wayne Klocke,2026-10-05,2545,100.0,72.69,0.43,0.0,0.0
+Envoy Air,ENY: The Line Check November 2026,2026-11-05,2624,99.96,72.05,3.16,0.04,0.08
+Envoy Air,ENY: The Line Check October 2026,2026-10-15,2574,100.0,77.31,6.45,0.0,0.04
+Envoy Air,ENY: The Pairing Report: Nov. Scheduling Brief,2026-10-23,2601,100.0,71.66,3.73,0.0,0.04
+ALPA National,FastRead National - 10/08/2026,2026-10-08,70336,99.98,65.44,3.09,0.02,0.04
+ALPA National,FastRead National - 10/15/2026,2026-10-15,70479,99.98,62.84,0.67,0.02,0.04
+ALPA National,FastRead National - 10/22/2026,2026-10-22,70636,99.98,59.47,0.76,0.02,0.03
+ALPA National,FastRead National - 10/29/2026,2026-10-29,70724,99.98,63.56,2.13,0.02,0.03
+ALPA National,FastRead National - 11/05/2026,2026-11-05,70793,99.97,59.75,1.54,0.03,0.02
+FedEx Express,FDX MEC FastRead - 10/14/26,2026-10-14,4775,99.98,72.98,0.65,0.02,0.04
+FedEx Express,FDX MEC FastRead - 10/28/26,2026-10-28,4782,99.98,66.64,1.67,0.02,0.02
+FedEx Express,FDX MEC FastRead - 10/8/26,2026-10-08,4795,100.0,75.37,18.56,0.0,0.0
+FedEx Express,FDX MEC FastRead: 4Q Meeting Day 1 - 10/21/26,2026-10-21,4762,99.96,72.25,1.7,0.04,0.02
+FedEx Express,FDX MEC FastRead: 4Q Meeting Day 2 - 10/22/26,2026-10-22,4786,99.96,72.22,1.61,0.04,0.06
+FedEx Express,FDX MEC FastRead: 4Q Meeting Day 3 - 10/23/26,2026-10-23,4781,99.96,72.44,0.71,0.04,0.0
+FedEx Express,FDX MEC FastRead: EVP Election - 10/28/26,2026-10-28,4782,99.98,70.17,0.54,0.02,0.02
+FedEx Express,FDX MEC FastRead: Online Survey - 10/19/26,2026-10-19,4763,99.98,68.94,3.91,0.02,0.02
+FedEx Express,FDX MEC FastRead: Open Enrollment - 10/26/26,2026-10-26,4781,100.0,71.41,4.33,0.0,0.0
+FedEx Express,FDX MEC FastRead: Veterans Day - 11/11/26,2026-11-11,4759,100.0,56.1,0.21,0.0,0.0
+Frontier Airlines,FFT - Communications Volunteers Wanted,2026-11-09,2210,99.95,66.64,0.5,0.05,0.05
+Frontier Airlines,FFT - New Reserve Guide,2026-11-10,2207,99.95,71.58,13.83,0.05,0.05
+Frontier Airlines,FFT - Open Climb #1 - New Hire,2026-11-05,45,100.0,77.78,8.89,0.0,0.0
+Frontier Airlines,FFT - Open Climb #11 - Contract 202,2026-11-09,17,100.0,64.71,0.0,0.0,5.88
+Frontier Airlines,FFT - Open Climb #16 - ALPA Overview,2026-10-12,27,100.0,70.37,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #17 - Check in with Mentor,2026-11-02,43,100.0,83.72,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #18 - Contract 302,2026-10-26,17,100.0,88.24,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #20 - Contract 303,2026-10-19,36,100.0,75.0,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #21 - ALPA PPS Is here for You!,2026-11-09,70,100.0,72.86,1.43,0.0,0.0
+Frontier Airlines,FFT - Open Climb #22 - Contract 204,2026-11-09,36,100.0,63.89,0.0,0.0,0.0
 Frontier Airlines,FFT - Open Climb #6 - How to Contact ALPA,2026-10-05,34,100.0,76.47,2.94,0.0,0.0
-Frontier Airlines,FFT - Open Climb #7 - New Hire - Contract 101,2026-10-05,18,100.0,83.33,0.0,0.0,0.0
-Frontier Airlines,FFT - Open Climb #8 - Orange Card,2026-10-12,18,100.0,61.11,0.0,0.0,0.0
-Frontier Airlines,FFT: ESC: Cabin Air Quality Events 10.05.26,2026-10-05,2214,100.0,70.42,1.99,0.0,0.0
-Frontier Airlines,FFT: From the Chair 09.29.26,2026-09-29,2185,100.0,76.06,0.82,0.0,0.05
-Frontier Airlines,FFT: MEC Meeting Notice,2026-10-01,2186,100.0,72.19,1.92,0.0,0.05
-Frontier Airlines,FFT: NC Member Elections Complete,2026-10-01,2184,100.0,75.27,0.87,0.0,0.0
-Frontier Airlines,FFT: NC Update #2 10.15.26,2026-10-15,2200,100.0,74.73,0.68,0.0,0.0
-Frontier Airlines,FFT: NC Update 10.02.26,2026-10-02,2216,100.0,75.27,0.77,0.0,0.0
-Frontier Airlines,FFT: Situational Awareness & Personal Security,2026-09-24,2196,99.95,72.48,0.41,0.05,0.05
-Frontier Airlines,FFT: Tail Talk September 2026,2026-09-30,2185,100.0,73.87,28.74,0.0,0.0
-Frontier Airlines,FFT: Understanding Your Karbon Jacket Options,2026-09-28,2184,100.0,77.98,12.96,0.0,0.0
-Frontier Airlines,FFT: Upcoming Events & Meetings,2026-10-16,2195,100.0,67.97,1.05,0.0,0.0
-Frontier Airlines,FFT: UPDATED MEC Meeting Notice,2026-10-06,2213,100.0,71.03,0.81,0.0,0.09
-Flair Airlines,FLE MEC 10/09/2026,2026-10-09,319,100.0,72.1,0.0,0.0,0.0
-Flair Airlines,FLE MEC UPDATE 10/02/2026,2026-10-02,315,100.0,74.92,0.95,0.0,0.0
-Flair Airlines,FLE MEC Update 10/16/26,2026-10-16,319,100.0,73.67,0.94,0.0,0.0
-Flair Airlines,FLE MEC UPDATE 9/25/2026,2026-09-25,318,100.0,69.5,1.57,0.0,0.0
-FedEx Express,Fly By Night - 10/1/26,2026-10-01,4786,100.0,75.14,22.84,0.0,0.0
-FedEx Express,Fly By Night - 10/8/26,2026-10-08,4793,100.0,73.67,12.94,0.0,0.0
-FedEx Express,Fly by Night - 9/21/26,2026-09-21,4797,99.98,74.42,11.8,0.02,0.02
-FedEx Express,Fly by Night - 9/23/26,2026-09-23,4792,99.98,73.81,10.85,0.02,0.02
-Delta,FRMT Update - November 2026,2026-10-09,17109,99.96,66.88,8.53,0.04,0.01
-Air Canada,From the Chair - September 29,2026-09-29,5637,99.95,76.32,10.97,0.05,0.02
-United Airlines,Grievance Update September 23 2026 - 737ORD TT+,2026-09-23,18034,99.98,71.71,1.08,0.02,0.02
-Hawaiian,Grievance: CCR Delay Settlement,2026-10-01,1203,100.0,78.8,0.75,0.0,0.0
-Hawaiian,HSAP: Accessing Intelex,2026-10-14,1198,100.0,75.04,0.83,0.0,0.0
-Jazz Aviation,JAZ MEC Direct - Chair's Message September 2026,2026-09-25,1167,100.0,82.09,0.77,0.0,0.09
-Jazz Aviation,JAZ MEC Direct - Report Times,2026-09-28,1165,100.0,82.06,0.69,0.0,0.09
-Jazz Aviation,JAZ MEC Direct - Snack Survey,2026-10-19,1133,100.0,78.64,25.24,0.0,0.0
-Jazz Aviation,JAZ NC Update 092226,2026-09-22,1170,100.0,83.5,0.85,0.0,0.09
-Jazz Aviation,JAZ NC Update 100926,2026-10-09,1151,100.0,80.45,0.87,0.0,0.0
-Jazz Aviation,JAZ NC Update 101626,2026-10-16,1131,100.0,83.38,0.97,0.0,0.0
-Jazz Aviation,JAZ Security Update - September 2026,2026-09-24,1167,100.0,79.95,11.65,0.0,0.09
-Jazz Aviation,JAZ System Scheduling Committee Update,2026-09-24,1171,100.0,80.79,0.51,0.0,0.09
-JetBlue,JBU -  Line Evaluator Committee Update,2026-10-08,192,99.48,83.25,2.62,0.52,0.0
-JetBlue,JBU - 2027 Retiring Pilots,2026-09-21,104,99.04,91.26,55.34,0.96,0.0
-JetBlue,JBU - For Ops' Sake 9-29-2026,2026-09-29,4435,100.0,70.1,0.65,0.0,0.05
-JetBlue,JBU - P2P Call Comm 261009,2026-10-09,193,100.0,76.17,22.8,0.0,0.0
-JetBlue,JBU -P2P MOT Calendar,2026-10-13,193,100.0,78.76,23.32,0.0,0.0
-JetBlue,JBU Committee Connection: October 14 2026,2026-10-14,4415,100.0,68.24,1.97,0.0,0.02
-JetBlue,JBU Jumpseat and Pass Travel Committee Update,2026-10-08,4420,100.0,70.93,1.38,0.0,0.0
-JetBlue,JBU MEC: Bidding and Awarding 2027 Vacation Update,2026-10-19,4414,100.0,70.53,0.32,0.0,0.0
-JetBlue,JBU Negotiating Days 889-891,2026-10-09,4421,99.95,69.11,0.34,0.05,0.0
-JetBlue,JBU P2P JTF 9-29-2029,2026-09-29,194,100.0,77.32,3.61,0.0,0.0
-JetBlue,JBU P2P: Just the Facts October 14 2026,2026-10-14,193,100.0,74.09,3.63,0.0,0.0
-JetBlue,JBU R&I Update: Open Enrollment,2026-10-19,4418,100.0,68.56,0.81,0.0,0.0
-JetBlue,JBU Vacation Comm 10-16-26,2026-10-17,4414,99.98,72.78,0.86,0.02,0.0
-JetBlue,JBU Vacation Update: 2027 Vacation Awards Update,2026-10-19,4413,100.0,68.84,0.66,0.0,0.0
-JetBlue,JBU Weekly Update October 2 2026,2026-10-02,4423,100.0,69.43,2.46,0.0,0.05
-JetBlue,JBU Weekly Update: October 16 2026,2026-10-16,4419,99.98,70.6,9.14,0.02,0.0
-JetBlue,JBU Weekly Update: October 9 2026,2026-10-09,4423,99.98,70.65,5.04,0.02,0.0
-JetBlue,JBU Weekly Update: September 25 2026,2026-09-25,4440,100.0,73.09,5.14,0.0,0.02
-JetBlue,JBU: SSC Update: Round 2 Vacation Awards,2026-10-15,4414,100.0,71.36,0.43,0.0,0.0
-JetBlue,JBU: System Scheduling Update: November Pairings,2026-10-01,4422,100.0,72.16,0.38,0.0,0.02
-Alaska Airlines,JNC Direct: Negotiations Update - October 1 2026,2026-10-01,4435,100.0,77.02,0.86,0.0,0.0
-Hawaiian,Joint Ventures Q&A,2026-10-03,1200,100.0,79.5,1.92,0.0,0.0
-FedEx Express,Jumpseat Committee Message - 10/2/26,2026-10-05,4804,99.98,73.35,0.6,0.02,0.02
-PSA Airlines,Jumpseat Etiquette Reminder,2026-10-20,2220,100.0,70.32,1.31,0.0,0.0
+Frontier Airlines,FFT - Open Climb #7 - New Hire - Contract 101,2026-11-02,52,100.0,76.92,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #8 - Orange Card,2026-11-09,52,100.0,69.23,0.0,0.0,0.0
+Frontier Airlines,FFT - Open Climb #9 - Contract 201,2026-10-26,17,100.0,58.82,5.88,0.0,0.0
+Frontier Airlines,FFT - Open Enrollment Update November 5,2026-11-05,2215,99.95,71.45,2.44,0.05,0.05
+Frontier Airlines,FFT - Reserve Guide Correction,2026-11-10,2205,99.95,68.56,0.91,0.05,0.0
+Frontier Airlines,FFT: 2027 Open Enrollment,2026-10-23,2181,100.0,74.19,4.08,0.0,0.0
+Frontier Airlines,FFT: Call for Volunteers: SPSC,2026-10-21,2180,100.0,72.94,0.64,0.0,0.0
+Frontier Airlines,FFT: ESC: Cabin Air Quality Events 10.05.26,2026-10-05,2214,100.0,71.32,1.99,0.0,0.0
+Frontier Airlines,FFT: MEC Chair Update,2026-10-26,2180,100.0,73.12,0.37,0.0,0.05
+Frontier Airlines,FFT: NC Update #2 10.15.26,2026-10-15,2200,100.0,77.45,0.68,0.0,0.0
+Frontier Airlines,FFT: NC Update 10.02.26,2026-10-02,2216,100.0,75.81,0.77,0.0,0.0
+Frontier Airlines,FFT: Q3 Earnings Call,2026-10-29,2178,100.0,78.15,8.86,0.0,0.0
+Frontier Airlines,FFT: Tail Talk October 2026,2026-10-30,2172,100.0,74.95,25.83,0.0,0.0
+Frontier Airlines,FFT: Upcoming Events & Meetings,2026-10-16,2195,100.0,70.11,1.05,0.0,0.0
+Frontier Airlines,FFT: UPDATED MEC Meeting Notice,2026-10-06,2212,100.0,71.88,0.77,0.0,0.09
+Flair Airlines,FLE MEC 10/09/2026,2026-10-09,319,100.0,72.41,0.0,0.0,0.0
+Flair Airlines,FLE MEC UPDATE 10/02/2026,2026-10-02,315,100.0,75.56,1.27,0.0,0.0
+Flair Airlines,FLE MEC Update 10/16/26,2026-10-16,319,100.0,75.24,0.94,0.0,0.0
+Flair Airlines,FLE MEC Update 10/23/2026,2026-10-23,337,99.7,74.4,8.63,0.3,0.3
+Flair Airlines,FLE MEC Update 10/30/2026,2026-10-30,339,100.0,72.27,2.65,0.0,0.0
+Flair Airlines,FLE MEC Update 11/09/2026,2026-11-09,335,100.0,72.84,2.39,0.0,0.0
+Flair Airlines,FLE MEC Update 11/11/2026,2026-11-11,335,100.0,64.18,0.0,0.0,0.3
+Flair Airlines,FLE MEC Update 11/6/2026,2026-11-06,337,100.0,70.33,1.19,0.0,0.3
+FedEx Express,Fly By Night - 10/29/26,2026-10-29,4776,99.98,72.98,12.19,0.02,0.02
+FedEx Express,Fly By Night - 10/8/26,2026-10-08,4793,100.0,74.69,13.08,0.0,0.02
+FedEx Express,Fly By Night - 11/3/26,2026-11-03,4770,99.98,72.26,9.35,0.02,0.02
+FedEx Express,Fly By Night - 11/5/26,2026-11-05,4765,100.0,71.82,21.22,0.0,0.04
+FedEx Express,Fly By Night - 11/9/26,2026-11-09,4762,99.98,70.38,6.78,0.02,0.02
+Delta,FRMT Update - December 2026,2026-11-09,17277,99.97,64.51,8.67,0.03,0.0
+Delta,FRMT Update - November 2026,2026-10-09,17109,99.96,67.83,8.75,0.04,0.01
+Hawaiian,From the Chair: Mahalo Nui Loa to Rob Willoughby,2026-11-01,1195,99.92,80.65,0.59,0.08,0.0
+ALPA National,From the President - 10/22/2026,2026-10-22,71877,99.99,60.8,0.29,0.01,0.04
+ALPA National,From the President - 10/28/2026,2026-10-28,71931,99.97,66.06,0.31,0.03,0.03
+ALPA National,From the President - 11/11/2026,2026-11-11,71966,99.98,41.38,0.11,0.02,0.02
+Delta,Government Affairs Update 26-02_PAC Wins,2026-10-29,17250,99.97,67.78,0.24,0.03,0.02
+FedEx Express,Grievance Committee Message - 11/2/26,2026-11-03,4773,99.98,75.61,3.46,0.02,0.04
+Hawaiian,Grievance: Deadhead Utilization,2026-10-30,1195,100.0,77.66,1.0,0.0,0.0
+Hawaiian,HAL MEC Meeting Recap - October 2026,2026-10-29,1196,100.0,78.51,1.0,0.0,0.0
+Hawaiian,HSAP: Accessing Intelex,2026-10-14,1198,100.0,78.8,1.17,0.0,0.0
+Jazz Aviation,JAZ MEC Direct - November 3 2026 (i),2026-11-03,1150,99.91,82.42,17.75,0.09,0.0
+Jazz Aviation,JAZ MEC Direct - October 30 2026,2026-10-30,1151,100.0,80.89,3.13,0.0,0.0
+Jazz Aviation,JAZ MEC Direct - Snack Survey,2026-10-19,1133,100.0,84.2,29.92,0.0,0.0
+Jazz Aviation,JAZ NC Update 100926,2026-10-09,1151,100.0,81.15,0.96,0.0,0.0
+Jazz Aviation,JAZ NC Update 101626,2026-10-16,1131,100.0,85.32,0.97,0.0,0.0
+JetBlue,JBU -  Line Evaluator Committee Update,2026-10-08,192,99.48,83.77,2.62,0.52,0.0
+JetBlue,JBU - For Ops' Sake: Software Reliability 11-5-26,2026-11-05,4403,99.95,69.21,0.84,0.05,0.0
+JetBlue,JBU - Line Evaluator Update October 27 2026,2026-10-27,190,100.0,83.16,4.74,0.0,0.0
+JetBlue,JBU - P2P Call Comm 261009,2026-10-09,193,100.0,77.2,22.8,0.0,0.0
+JetBlue,JBU - SSC Holiday Bidding 1126,2026-11-02,4391,100.0,73.2,7.42,0.0,0.0
+JetBlue,JBU - SSC: December Pairings 10-30-26,2026-10-30,4392,99.98,73.54,0.55,0.02,0.0
+JetBlue,JBU -P2P MOT Calendar,2026-10-13,193,100.0,80.31,23.83,0.0,0.0
+JetBlue,JBU Committee Connection: October 14 2026,2026-10-14,4415,100.0,71.01,2.04,0.0,0.02
+JetBlue,JBU Jumpseat and Pass Travel Committee Update,2026-10-08,4420,100.0,72.17,1.38,0.0,0.0
+JetBlue,JBU MEC Recap: October 22 2026,2026-10-22,4411,99.98,68.82,0.54,0.02,0.0
+JetBlue,JBU MEC Update: Regular MEC Meeting Recap Day,2026-10-24,4411,100.0,70.51,0.52,0.0,0.0
+JetBlue,JBU MEC: Bidding and Awarding 2027 Vacation Update,2026-10-19,4414,100.0,75.51,0.41,0.0,0.0
+JetBlue,JBU Negotiating Days 889-891,2026-10-09,4421,99.95,70.11,0.34,0.05,0.0
+JetBlue,JBU P2P: Just the Facts October 14 2026,2026-10-14,193,100.0,77.2,3.63,0.0,0.0
+JetBlue,JBU R&I Update: Open Enrollment,2026-10-19,4418,100.0,74.63,1.34,0.0,0.0
+JetBlue,JBU SSC Update: Supplemental System Bid 10-28-26,2026-10-28,4405,99.98,73.05,2.54,0.02,0.0
+JetBlue,JBU Vacation Comm 10-16-26,2026-10-17,4414,99.98,75.21,0.97,0.02,0.0
+JetBlue,JBU Vacation Update: 2027 Vacation Awards Update,2026-10-19,4413,100.0,72.24,0.75,0.0,0.0
+JetBlue,JBU Veterans Day Message: November 11 2026,2026-11-11,4383,99.95,55.03,0.18,0.05,0.0
+JetBlue,JBU Weekly Update October 2 2026,2026-10-02,4423,100.0,70.13,2.55,0.0,0.05
+JetBlue,JBU Weekly Update: November 6 2026,2026-11-06,4388,99.98,69.64,1.25,0.02,0.0
+JetBlue,JBU Weekly Update: October 16 2026,2026-10-16,4419,99.98,72.82,9.71,0.02,0.0
+JetBlue,JBU Weekly Update: October 23 2026,2026-10-23,4410,100.0,70.75,1.93,0.0,0.0
+JetBlue,JBU Weekly Update: October 30 2026,2026-10-30,4396,99.98,71.06,4.71,0.02,0.0
+JetBlue,JBU Weekly Update: October 9 2026,2026-10-09,4423,99.98,71.57,5.16,0.02,0.0
+JetBlue,JBU: SSC Update: Round 2 Vacation Awards,2026-10-15,4414,100.0,73.45,0.43,0.0,0.0
+Alaska Airlines,JNC Direct: Negotiations Update - November 5 2026,2026-11-05,4410,100.0,74.72,1.22,0.0,0.0
+Hawaiian,Joint Ventures Q&A,2026-10-03,1200,100.0,80.0,1.92,0.0,0.0
+FedEx Express,Jumpseat Committee Message - 10/2/26,2026-10-05,4804,99.98,74.0,0.6,0.02,0.02
+PSA Airlines,Jumpseat Etiquette Reminder,2026-10-20,2220,100.0,76.62,1.44,0.0,0.0
+Hawaiian,Jumpseat: Committee Update - October 2026,2026-10-29,1196,100.0,74.92,1.09,0.0,0.0
 Keewatin Air,KEW Negotiating Committee Update 10/8/2026,2026-10-08,216,100.0,72.69,5.56,0.0,0.0
-Keewatin Air,KEW Negotiating Committee Update 9/23/2026,2026-09-23,213,100.0,75.12,2.35,0.0,0.0
 Kelowna Flightcraft,KFC MEC UPDATE 10/02/2026,2026-10-09,35,100.0,65.71,28.57,0.0,0.0
-Kelowna Flightcraft,KFC MEC UPDATE 9/21/2026,2026-09-23,35,100.0,74.29,5.71,0.0,0.0
-Kelowna Flightcraft,KFC MEC UPDATE 9/28/2026,2026-09-28,36,97.22,71.43,8.57,2.78,0.0
-PSA Airlines,LOA 39 FAQ,2026-10-07,2213,100.0,64.12,4.61,0.0,0.0
-PSA Airlines,LOA 39 Ratification Vote Results,2026-10-20,2220,100.0,72.43,0.72,0.0,0.0
-PSA Airlines,LOA 39 Rollout,2026-09-28,2201,100.0,80.05,7.0,0.0,0.0
-PSA Airlines,LOA39 Vote Reminder,2026-10-19,2219,100.0,62.78,11.58,0.0,0.0
-FedEx Express,LOSA Message - 10/13/26,2026-10-13,4777,99.98,67.67,0.36,0.02,0.04
-FedEx Express,LOSA Message - 10/2/26,2026-10-02,4804,99.98,72.56,0.29,0.02,0.0
-FedEx Express,LOSA Message - 10/7/26,2026-10-07,4798,99.98,72.19,0.31,0.02,0.0
-Mesa Air Group,MAG Hotline 20261009-b,2026-10-09,567,100.0,67.9,1.94,0.0,0.0
-Mesa Air Group,MAG Hotline 20261016,2026-10-16,571,100.0,65.85,1.58,0.0,0.18
-Mesa Air Group,MAG Merger Update - October 14 2026,2026-10-14,567,100.0,61.55,3.53,0.0,0.0
-Mesa Air Group,MAG Merger Update - October 2 2026,2026-10-02,561,100.0,67.74,6.06,0.0,0.0
-Mesa Air Group,MAG Merger Update - October 20 2026,2026-10-20,581,100.0,60.41,2.58,0.0,0.17
-Mesa Air Group,MAG Merger Update - October 5 2026,2026-10-05,562,99.82,70.41,3.57,0.18,0.0
-Mesa Air Group,MAG Merger Update - October 7 2026,2026-10-07,562,100.0,64.77,2.67,0.0,0.0
-Mesa Air Group,MAG Merger Update - October 9 2026,2026-10-09,565,100.0,69.2,6.02,0.0,0.0
-Mesa Air Group,MAG Merger Update - September 23 2026,2026-09-23,565,99.82,71.45,2.3,0.18,0.0
-Mesa Air Group,MAG Scheduling Committee - October Update,2026-10-13,568,100.0,68.49,2.64,0.0,0.0
-Morningstar,MAL007-Training Tips & Resources,2026-09-29,141,100.0,65.25,4.26,0.0,0.0
-Morningstar,MAL008-Six Training Study Tips,2026-10-13,141,100.0,59.57,12.06,0.0,0.0
-FedEx Express,MEC Chair Message - 10/20/26,2026-10-20,4762,99.98,68.83,0.8,0.02,0.0
-FedEx Express,MEC Chair Message - 9/23/26,2026-09-23,4792,99.98,77.0,0.58,0.02,0.0
-FedEx Express,MEC FastRead - 9/25/26,2026-09-25,4790,100.0,73.97,0.96,0.0,0.02
-Alaska Airlines,MEC Meeting Agenda October 10-14-26,2026-10-14,3272,99.94,69.72,5.93,0.06,0.0
-Delta,MEC News - October 1 2026,2026-10-01,17081,99.97,58.55,8.99,0.03,0.0
-Delta,MEC News - October 15 2026,2026-10-15,17103,99.98,69.53,8.65,0.02,0.0
-Delta,MEC News - September 24 2026,2026-09-24,17043,99.99,73.34,4.59,0.01,0.01
-United Airlines,MEC Update - October 16 2026: Annual Enrollment,2026-10-16,18142,100.0,71.26,3.69,0.0,0.0
-Air Canada,MEC Update - Our History,2026-10-15,5624,99.98,71.31,12.88,0.02,0.02
-Alaska Airlines,MEC Update 10-1-26,2026-10-01,3280,100.0,74.3,3.6,0.0,0.0
-United Airlines,MEC Update October 12 2026 Hurricane Isaias,2026-10-12,18148,100.0,67.78,0.98,0.0,0.01
-United Airlines,MEC Update October 13 2026 CMAP and CASC,2026-10-13,18148,100.0,70.66,2.91,0.0,0.01
-United Airlines,MEC Update October 14 2026 - CASC/Fatigue,2026-10-14,18145,99.99,69.66,6.08,0.01,0.02
-Alaska Airlines,MEC Update October 15 2026,2026-10-16,3276,100.0,72.65,25.49,0.0,0.03
-United Airlines,MEC Update October 9 2026 Hurricane Isaias,2026-10-10,18156,99.97,68.3,1.32,0.03,0.0
-United Airlines,MEC Update September 25 2026 - Trip Trade+ Issue,2026-09-25,18102,99.99,72.21,1.66,0.01,0.02
-United Airlines,MEC Update September 28 2026 - TT+ Misfire,2026-09-28,18102,99.99,73.24,1.91,0.01,0.01
-United Airlines,MEC Update September 30 2026 - One Year Away,2026-09-30,18048,99.98,69.27,1.46,0.02,0.01
-Hawaiian,MEC Update: October 13 2026,2026-10-13,1200,100.0,79.08,5.83,0.0,0.0
-Hawaiian,MEC Update: October 2 2026,2026-10-02,1203,100.0,80.3,13.97,0.0,0.0
-United Airlines,MEC Weekly Update: October 1 2026,2026-10-01,18049,99.99,70.48,9.02,0.01,0.0
-United Airlines,MEC Weekly Update: October 15 2026,2026-10-15,18141,99.99,67.34,6.95,0.01,0.01
-United Airlines,MEC Weekly Update: October 8 2026,2026-10-08,18043,99.98,69.33,7.02,0.02,0.01
-United Airlines,MEC Weekly Update: September 24 2026,2026-09-24,18036,99.98,70.85,7.52,0.02,0.02
-Breeze Airways,MXY - Alex + Sean Creed Podcast,2026-10-05,608,100.0,59.87,3.62,0.0,0.49
-Breeze Airways,MXY - All Pilot Call Oct 7,2026-10-02,610,100.0,52.3,4.26,0.0,0.0
-Breeze Airways,MXY - Committee Spotlight - Training,2026-09-30,608,100.0,51.97,6.41,0.0,0.0
-Breeze Airways,MXY - NC Episode 1: Understanding Mediation,2026-09-22,599,100.0,64.11,7.18,0.0,0.17
-Breeze Airways,MXY - Propelling Breeze October Edition #1,2026-10-14,614,100.0,62.87,2.12,0.0,0.0
-Breeze Airways,MXY - R&I Poll,2026-09-29,606,100.0,63.53,9.08,0.0,0.0
-Breeze Airways,MXY - Reserve Scheduling Change,2026-10-09,607,100.0,54.04,0.82,0.0,0.0
-Breeze Airways,MXY -- Propelling Breeze 09232026,2026-09-24,599,100.0,63.11,3.01,0.0,0.0
-FedEx Express,Negotiating Committee Message - 10/14/26,2026-10-14,4777,99.98,76.72,0.59,0.02,0.04
-FedEx Express,Negotiating Committee Message - 10/15/26,2026-10-15,4774,100.0,77.08,0.59,0.0,0.02
-FedEx Express,Negotiating Committee Message - 10/19/26,2026-10-19,4766,99.98,73.77,0.44,0.02,0.02
-FedEx Express,Negotiating Committee Message - 9/23/26,2026-09-23,4796,99.98,81.23,18.92,0.02,0.04
-West Jet Airlines,Negots in the Room Update 10/19/26,2026-10-19,2366,100.0,77.77,4.06,0.0,0.0
-West Jet Airlines,Negots in the Room Updates 10/13/26,2026-10-14,2355,100.0,80.64,18.47,0.0,0.0
-Alaska Airlines,November 2026 Scheduling Summary,2026-09-30,3279,100.0,76.76,31.38,0.0,0.0
-FedEx Express,November SIG Notes - 10/2/26,2026-10-02,4804,99.98,79.03,36.14,0.02,0.0
-PSA Airlines,Pay Ext,2026-10-07,2211,100.0,80.19,1.04,0.0,0.0
-Hawaiian,Pay: 717 Pay Discrepancies; Q3 CQDL Pay,2026-10-13,1200,100.0,75.83,0.58,0.0,0.0
-PAL Airlines,PBA MEC UPDATE 10/09/2026,2026-10-09,242,100.0,50.41,0.0,0.0,0.41
-PAL Airlines,PBA MEC UPDATE 9/23/2026,2026-10-02,235,100.0,64.26,0.85,0.0,0.0
-PSA Airlines,PBS E&FA Comparison / Vote Opening,2026-10-13,2220,99.95,68.41,4.73,0.05,0.05
-Piedmont,PDT Across the Table 10.9.26 - PSP AIP Reached,2026-10-09,924,100.0,70.24,1.84,0.0,0.0
-Piedmont,PDT CASC Update 9.29.26 - Safety Standarization,2026-09-29,932,100.0,76.61,1.5,0.0,0.11
-Piedmont,PDT Digest 10.8.26 - Bettina Worley Memoriam,2026-10-08,941,100.0,78.11,4.78,0.0,0.0
-Piedmont,PDT Digest 9.24.26 - PBS Practice Bidding,2026-09-24,933,100.0,76.1,7.07,0.0,0.21
-Piedmont,PDT Gazette 20261001 - ICYMI Items,2026-10-01,938,100.0,58.74,10.02,0.0,0.0
-Piedmont,PDT Gazette 2026105,2026-10-15,932,100.0,71.24,14.48,0.0,0.0
-Piedmont,PDT MEC Alert 10.7.26 - Envoy PSP Extended,2026-10-07,937,100.0,78.01,0.85,0.0,0.0
-Piedmont,PDT PBS 9.25.26 - Sept. Practice Bid Results,2026-09-25,932,100.0,74.46,4.29,0.0,0.0
-Piedmont,PDT PBS Update 10.13.26 - Vacation Raffle,2026-10-13,924,100.0,72.51,1.41,0.0,0.0
-Piedmont,PDT PBS Update 10.14.26 - Upcoming Events,2026-10-14,923,100.0,71.94,4.55,0.0,0.0
-Piedmont,PDT PBS Update 9.30.26 - Parallel Bidding Reminder,2026-09-30,941,100.0,77.68,16.26,0.0,0.0
-Porter,POE MEC Update 10/2/2026,2026-10-02,922,100.0,75.16,3.9,0.0,0.0
-Porter,POE MEC Update 9/25/2026,2026-09-25,923,100.0,76.49,8.13,0.0,0.0
-Porter,POE MEC Update 9/27/2026,2026-09-27,921,100.0,77.2,10.86,0.0,0.0
-Porter,POE MEC Update 9/30/2026,2026-09-30,922,100.0,72.02,8.35,0.0,0.0
-Porter,POE Negots Notes 10/15/2026,2026-10-15,948,100.0,78.06,18.88,0.0,0.0
-Porter,POE Negots Notes 10/7/2026,2026-10-07,925,100.0,77.62,1.3,0.0,0.0
-Porter,POE Negots Notes 9/23/2026,2026-09-23,926,100.0,78.73,1.73,0.0,0.0
-Porter,POE SPC Update 10/14/2026,2026-10-14,948,100.0,74.68,8.44,0.0,0.0
-FedEx Express,Positive Rate Weekly - 10/13/26,2026-10-13,4776,99.98,69.82,3.2,0.02,0.02
-FedEx Express,Positive Rate Weekly - 10/20/26,2026-10-20,4762,99.98,57.07,4.18,0.02,0.0
-FedEx Express,Positive Rate Weekly - 10/6/26,2026-10-06,4799,99.98,71.99,5.06,0.02,0.0
-FedEx Express,Positive Rate Weekly - 9/22/26,2026-09-22,4795,99.98,74.43,5.47,0.02,0.0
-FedEx Express,Positive Rate Weekly - 9/29/26,2026-09-29,4790,100.0,74.91,11.8,0.0,0.02
-PSA Airlines,PSA - Chairmans Letter 10152026,2026-10-16,2220,100.0,73.38,8.42,0.0,0.0
-PAL Airlines,PVL Family Awareness Reminder 9/23/2026,2026-09-23,190,100.0,78.42,6.84,0.0,0.0
-PAL Airlines,PVL MEC Update 9/22/2026,2026-09-25,311,100.0,70.74,1.93,0.0,0.0
-PAL Airlines,PVL MEC Update 9/25/2026,2026-09-25,309,100.0,65.37,3.88,0.0,0.0
-PAL Airlines,PVL MEC Update 9/28/2026,2026-09-28,58,100.0,84.48,5.17,0.0,0.0
-PAL Airlines,PVL MEC Update 9/29/2026,2026-10-02,192,100.0,80.73,4.17,0.0,0.0
-PAL Airlines,PVL Negotiating Committee Update 10/5/2026,2026-10-05,309,100.0,72.82,1.94,0.0,0.0
-PAL Airlines,PVL Negotiating Committee Update 10/8/2026,2026-10-08,312,100.0,69.55,2.24,0.0,0.0
-PAL Airlines,PVL Negotiating Committee Update 10/9/2026,2026-10-14,314,100.0,66.88,2.87,0.0,0.0
+Kelowna Flightcraft,KFC MEC Update 11/2/26,2026-11-03,95,100.0,62.11,1.05,0.0,0.0
+United Airlines,Letter from the Chair: October 23 2026,2026-10-27,18167,99.98,73.14,4.32,0.02,0.03
+PSA Airlines,LOA 39 FAQ,2026-10-07,2213,100.0,65.21,4.79,0.0,0.0
+PSA Airlines,LOA 39 Ratification Vote Results,2026-10-20,2220,100.0,79.86,0.9,0.0,0.05
+PSA Airlines,LOA39 Vote Reminder,2026-10-19,2219,100.0,66.25,11.85,0.0,0.0
+FedEx Express,LOSA Message - 10/13/26,2026-10-13,4777,99.98,70.37,0.36,0.02,0.06
+FedEx Express,LOSA Message - 10/2/26,2026-10-02,4804,99.98,73.25,0.29,0.02,0.0
+FedEx Express,LOSA Message - 10/7/26,2026-10-07,4798,99.98,72.92,0.31,0.02,0.0
+Mesa Air Group,MAG Alert: Honoring CA Paul Allred,2026-11-06,583,99.83,69.42,17.7,0.17,0.0
+Mesa Air Group,MAG Alert: MEC Chair Transition,2026-10-22,580,100.0,67.24,1.21,0.0,0.0
+Mesa Air Group,MAG Alert: Negotiations Update from Your MEC,2026-10-28,582,100.0,72.68,2.58,0.0,0.0
+Mesa Air Group,MAG Chair's Message,2026-10-31,580,100.0,71.72,1.21,0.0,0.0
+Mesa Air Group,MAG Chair's Update - November 1 2026,2026-11-01,581,100.0,70.57,1.89,0.0,0.0
+Mesa Air Group,MAG Hotline 20261009-b,2026-10-09,567,100.0,68.96,1.94,0.0,0.18
+Mesa Air Group,MAG Hotline 20261016,2026-10-16,571,100.0,67.43,1.58,0.0,0.35
+Mesa Air Group,MAG Hotline 20261030,2026-10-30,583,100.0,68.78,2.06,0.0,0.0
+Mesa Air Group,MAG Hotline 20261106,2026-11-06,583,99.83,65.46,7.04,0.17,0.17
+Mesa Air Group,MAG MEC Chair's Update - November 10 2026,2026-11-10,585,99.83,61.82,2.23,0.17,0.0
+Mesa Air Group,MAG MEC Chair's Update - November 2 2026,2026-11-02,583,100.0,73.58,2.57,0.0,0.0
+Mesa Air Group,MAG MEC Chair's Update - November 5 2026,2026-11-05,588,99.83,67.46,2.04,0.17,0.0
+Mesa Air Group,MAG Merger Update - October 14 2026,2026-10-14,567,100.0,64.02,3.53,0.0,0.18
+Mesa Air Group,MAG Merger Update - October 2 2026,2026-10-02,561,100.0,68.45,6.24,0.0,0.18
+Mesa Air Group,MAG Merger Update - October 20 2026,2026-10-20,581,100.0,71.26,3.27,0.0,0.34
+Mesa Air Group,MAG Merger Update - October 23 2026,2026-10-23,581,100.0,72.12,1.72,0.0,0.0
+Mesa Air Group,MAG Merger Update - October 5 2026,2026-10-05,562,99.82,70.77,3.57,0.18,0.18
+Mesa Air Group,MAG Merger Update - October 7 2026,2026-10-07,562,100.0,65.66,2.67,0.0,0.18
+Mesa Air Group,MAG Merger Update - October 9 2026,2026-10-09,565,100.0,70.09,6.37,0.0,0.18
+Mesa Air Group,MAG Scheduling Committee - October Update,2026-10-13,568,100.0,70.42,2.64,0.0,0.18
+Morningstar,MAL008-Six Training Study Tips,2026-10-13,141,100.0,62.41,12.06,0.0,0.0
+Morningstar,MAL009-Ensuring Quality Crew Accommodations,2026-10-27,140,100.0,61.43,2.14,0.0,0.0
+Morningstar,MAL010-Filing UR Expenses and Tax Considerations,2026-11-10,138,100.0,60.87,7.25,0.0,0.0
+Air Canada,MEC Alert - October 2026,2026-10-23,5619,100.0,79.3,0.52,0.0,0.0
+Hawaiian,MEC Alert: Doug Grant Elected ALPA First VP,2026-10-28,1195,100.0,79.08,0.59,0.0,0.0
+FedEx Express,MEC Chair Message - 10/20/26,2026-10-20,4762,99.98,77.74,1.01,0.02,0.02
+FedEx Express,MEC Chair Message - 11/2/26,2026-11-02,4771,100.0,76.0,0.61,0.0,0.02
+United Airlines,MEC Chair Update: November 3 2026,2026-11-03,18154,99.98,74.18,0.64,0.02,0.01
+Alaska Airlines,MEC Meeting Agenda October 10-14-26,2026-10-14,3272,99.94,72.35,5.99,0.06,0.0
+Delta,MEC News - November 5 2026,2026-11-05,17287,99.98,62.15,7.28,0.02,0.01
+Delta,MEC News - October 15 2026,2026-10-15,17103,99.98,72.17,8.96,0.02,0.0
+Delta,MEC News - October 22 2026,2026-10-22,17206,99.99,66.71,15.19,0.01,0.01
+Delta,MEC News - October 29 2026,2026-10-29,17249,99.98,71.73,6.19,0.02,0.02
+Alaska Airlines,MEC Special Meeting 11-9-26,2026-11-08,3258,100.0,78.45,31.09,0.0,0.0
+United Airlines,MEC Update - October 16 2026: Annual Enrollment,2026-10-16,18142,100.0,74.63,4.85,0.0,0.02
+Air Canada,MEC Update - Our History,2026-10-15,5624,99.98,73.48,13.43,0.02,0.02
+Alaska Airlines,MEC Update 10-29-26,2026-10-29,3267,99.97,75.84,9.55,0.03,0.0
+United Airlines,MEC Update Military Leave Audit October 31 2026,2026-10-31,18155,99.98,71.75,0.81,0.02,0.02
+United Airlines,MEC Update October 12 2026 Hurricane Isaias,2026-10-12,18148,100.0,70.38,1.0,0.0,0.02
+United Airlines,MEC Update October 13 2026 CMAP and CASC,2026-10-13,18148,100.0,73.64,3.04,0.0,0.03
+United Airlines,MEC Update October 14 2026 - CASC/Fatigue,2026-10-14,18145,99.99,72.72,6.3,0.01,0.03
+Alaska Airlines,MEC Update October 15 2026,2026-10-16,3276,100.0,74.69,26.5,0.0,0.03
+United Airlines,MEC Update October 9 2026 Hurricane Isaias,2026-10-10,18156,99.97,69.63,1.33,0.03,0.0
+United Airlines,MEC Update: CDG/MXP Hotels - October 22 2026,2026-10-22,18131,99.98,69.11,1.59,0.02,0.02
+Hawaiian,MEC Update: November 1 2026,2026-11-01,1195,99.92,79.98,2.93,0.08,0.0
+Hawaiian,MEC Update: October 13 2026,2026-10-13,1200,100.0,82.08,6.83,0.0,0.0
+Hawaiian,MEC Update: October 2 2026,2026-10-02,1201,100.0,80.6,14.07,0.0,0.0
+United Airlines,MEC Update: October MEC Meeting - October 21 2026,2026-10-30,18139,99.98,64.02,0.88,0.02,0.01
+United Airlines,MEC Weekly Update: November 5 2026,2026-11-05,18159,99.99,69.29,6.18,0.01,0.01
+United Airlines,MEC Weekly Update: October 15 2026,2026-10-15,18141,99.99,70.42,7.44,0.01,0.02
+United Airlines,MEC Weekly Update: October 23 2026,2026-10-29,18160,99.98,72.43,9.39,0.02,0.03
+United Airlines,MEC Weekly Update: October 8 2026,2026-10-08,18043,99.98,70.59,7.25,0.02,0.01
+Delta,MEC_Chairmans_Letter_Oct_21_2026,2026-10-21,17148,99.98,74.02,1.25,0.02,0.01
+Breeze Airways,MXY - Alex + Sean Creed Podcast,2026-10-05,608,100.0,60.53,3.62,0.0,0.49
+Breeze Airways,MXY - All Pilot Call Oct 7,2026-10-02,607,100.0,53.54,3.79,0.0,0.0
+Breeze Airways,MXY - Capt. Sam Long VC Resignation,2026-11-02,630,100.0,69.84,2.06,0.0,0.0
+Breeze Airways,MXY - Committee Spotlight - R&I,2026-11-09,632,100.0,47.94,5.38,0.0,0.0
+Breeze Airways,MXY - Episode 12 Propelling Breeze Podcast,2026-11-06,629,100.0,56.6,4.13,0.0,0.0
+Breeze Airways,MXY - FO Rep / Vice Chair Election Process,2026-11-03,630,100.0,63.65,0.95,0.0,0.0
+Breeze Airways,MXY - Negotiations Corner Episode 2 Is Now Out,2026-10-21,625,100.0,58.88,7.84,0.0,0.0
+Breeze Airways,MXY - Our Hearts Are With Those Lost in Palm Beach,2026-11-02,630,100.0,59.37,1.11,0.0,0.0
+Breeze Airways,MXY - Propelling Breeze October Edition #1,2026-10-14,614,100.0,65.96,2.12,0.0,0.0
+Breeze Airways,MXY - Propelling Breeze October Edition #2,2026-10-28,624,100.0,60.74,4.49,0.0,0.16
+Breeze Airways,MXY - Reserve Scheduling Change,2026-10-09,607,100.0,56.18,0.82,0.0,0.0
+Breeze Airways,MXY - Veterans Day,2026-11-11,632,100.0,37.03,0.47,0.0,0.0
+FedEx Express,Negotiating Committee Message - 10/14/26,2026-10-14,4777,99.98,79.31,0.59,0.02,0.08
+FedEx Express,Negotiating Committee Message - 10/15/26,2026-10-15,4774,100.0,79.26,0.61,0.0,0.06
+FedEx Express,Negotiating Committee Message - 10/19/26,2026-10-19,4766,99.98,77.88,0.48,0.02,0.06
+FedEx Express,Negotiating Committee Message - 11/5/26,2026-11-06,4767,100.0,76.69,25.61,0.0,0.0
+West Jet Airlines,Negots in the Room Update 10/19/26,2026-10-19,2366,100.0,82.04,4.4,0.0,0.0
+West Jet Airlines,Negots in the Room Updates 10/13/26,2026-10-14,2355,100.0,82.42,18.56,0.0,0.0
+FedEx Express,November SIG Notes - 10/2/26,2026-10-02,4804,99.98,79.68,36.44,0.02,0.0
+PSA Airlines,Pay Ext,2026-10-07,2211,100.0,81.0,1.09,0.0,0.0
+Hawaiian,Pay: 717 Pay Discrepancies; Q3 CQDL Pay,2026-10-13,1200,100.0,78.25,0.58,0.0,0.0
+PAL Airlines,PBA MEC UPDATE 10/09/2026,2026-10-09,242,100.0,51.65,0.0,0.0,0.41
+PAL Airlines,PBA MEC Update 11/10/26,2026-11-10,237,100.0,54.43,1.27,0.0,0.0
+PAL Airlines,PBA MEC Update 11/11/26,2026-11-11,236,100.0,47.88,0.0,0.0,0.0
+PAL Airlines,PBA MEC Update 11/2/26,2026-11-02,241,100.0,60.17,2.49,0.0,0.0
+PAL Airlines,PBA MEC Update 11/4/26,2026-11-04,239,100.0,58.58,1.26,0.0,0.0
+PAL Airlines,PBA MEC Update 11/6//26,2026-11-06,240,100.0,59.58,1.67,0.0,0.0
+PAL Airlines,PBA MEC UPDATE 9/23/2026,2026-10-02,234,100.0,64.53,0.43,0.0,0.0
+Air Canada,PBS December Guide - 2026,2026-10-30,5631,99.98,76.43,2.93,0.02,0.0
+PSA Airlines,PBS E&FA Comparison / Vote Opening,2026-10-13,2220,99.95,71.38,4.78,0.05,0.05
+Piedmont,PDT Across the Table 10.9.26 - PSP AIP Reached,2026-10-09,924,100.0,71.32,1.84,0.0,0.11
+Piedmont,PDT Digest 10.22.26 - MEC Meeting Link,2026-10-22,930,100.0,76.56,6.02,0.0,0.22
+Piedmont,PDT Digest 10.8.26 - Bettina Worley Memoriam,2026-10-08,941,100.0,79.6,4.89,0.0,0.11
+Piedmont,PDT Digest 11.5.26 - PBS Update,2026-11-05,928,100.0,73.81,3.88,0.0,0.0
+Piedmont,PDT Gazette 20261029,2026-10-29,933,100.0,64.42,4.18,0.0,0.11
+Piedmont,PDT Gazette 2026105,2026-10-15,932,100.0,75.0,15.88,0.0,0.11
+Piedmont,PDT MEC Alert 10.7.26 - Envoy PSP Extended,2026-10-07,937,100.0,79.19,0.96,0.0,0.11
+Piedmont,PDT PBS Update 10.13.26 - Vacation Raffle,2026-10-13,924,100.0,76.08,1.62,0.0,0.11
+Piedmont,PDT PBS Update 10.14.26 - Upcoming Events,2026-10-14,923,100.0,75.73,5.85,0.0,0.11
+Porter,POE MEC Update 10/2/2026,2026-10-02,922,100.0,75.6,3.9,0.0,0.0
+Porter,POE MEC Update 10/22/2026,2026-10-22,943,100.0,75.08,3.82,0.0,0.0
+Porter,POE MEC Update 10/23/2026,2026-10-23,943,99.89,76.54,7.11,0.11,0.0
+Porter,POE MEC Update 10/26/2026,2026-10-26,943,100.0,70.84,7.1,0.0,0.0
+Porter,POE MEC Update 10/30/2026,2026-10-30,942,100.0,84.08,24.63,0.0,0.0
+Porter,POE MEC Update 11/2/2026,2026-11-03,942,100.0,75.69,4.25,0.0,0.0
+Porter,POE MEC Update 11/6/2026,2026-11-06,942,100.0,77.6,5.31,0.0,0.0
+Porter,POE Message From The Chair 10/21/2026,2026-10-21,944,100.0,77.65,12.92,0.0,0.0
+Porter,POE Negots Notes 10/15/2026,2026-10-15,948,100.0,80.49,19.73,0.0,0.0
+Porter,POE Negots Notes 10/7/2026,2026-10-07,925,100.0,78.05,1.3,0.0,0.0
+Porter,POE Negots Notes 11/9/2026,2026-11-09,947,100.0,78.99,6.76,0.0,0.0
+Porter,POE Scheduling Committee Update 11/3/2026,2026-11-03,942,100.0,76.01,1.59,0.0,0.0
+Porter,POE SPC Update 10/14/2026,2026-10-14,948,100.0,77.43,8.86,0.0,0.0
+Porter,POE SPSC Update 11/10/2026,2026-11-10,949,100.0,71.55,4.74,0.0,0.0
+FedEx Express,Positive Rate Weekly - 10/13/26,2026-10-13,4776,99.98,73.03,3.29,0.02,0.04
+FedEx Express,Positive Rate Weekly - 10/20/26,2026-10-20,4762,99.98,73.22,6.74,0.02,0.02
+FedEx Express,Positive Rate Weekly - 10/27/26,2026-10-27,4782,100.0,72.71,8.89,0.0,0.0
+FedEx Express,Positive Rate Weekly - 10/6/26,2026-10-06,4799,99.98,72.76,5.15,0.02,0.0
+FedEx Express,Positive Rate Weekly - 11/10/26,2026-11-10,4761,99.98,67.14,2.86,0.02,0.0
+FedEx Express,Positive Rate Weekly - 11/3/26,2026-11-03,4770,99.98,70.31,5.26,0.02,0.04
+PSA Airlines,PSA - Bid Package - December 2026,2026-11-07,2235,99.87,71.82,3.41,0.13,0.0
+PSA Airlines,PSA - Chairmans Letter 10152026,2026-10-16,2220,100.0,75.81,8.56,0.0,0.0
+PSA Airlines,PSA - Chairmans Letter 10232026,2026-10-23,2219,99.95,75.34,0.5,0.05,0.0
+PSA Airlines,PSA - Veterans Day,2026-11-11,2227,99.96,39.98,0.31,0.04,0.0
+PSA Airlines,PSA - Virtual Road Show with MEC Leadership,2026-11-11,2227,99.96,58.76,2.38,0.04,0.0
+PSA Airlines,PSA: Chairman's Message 11/4/2026,2026-11-04,2227,100.0,71.04,40.59,0.0,0.0
+Pascan (Custodianship),PSC MEC UPDATE 11/3/2026,2026-11-03,111,100.0,59.46,0.9,0.0,0.0
+PAL Airlines,PVL MEC Update 10/27/2026,2026-10-27,204,100.0,80.39,1.96,0.0,0.0
+PAL Airlines,PVL MEC Update 11/2/2026,2026-11-03,322,100.0,69.88,1.55,0.0,0.0
+PAL Airlines,PVL MEC Update 11/4/2026,2026-11-10,326,100.0,67.48,13.19,0.0,0.0
+PAL Airlines,PVL MEC Update 9/29/2026,2026-10-02,190,100.0,80.53,3.16,0.0,0.0
+PAL Airlines,PVL Negotiating Committee Update 10/5/2026,2026-10-05,309,100.0,73.46,1.94,0.0,0.0
+PAL Airlines,PVL Negotiating Committee Update 10/8/2026,2026-10-08,312,100.0,70.19,2.24,0.0,0.0
+PAL Airlines,PVL Negotiating Committee Update 10/9/2026,2026-10-14,314,100.0,68.79,3.18,0.0,0.0
 PAL Airlines,PVL Pension & Benefits Committee Update 10/2/2026,2026-10-04,309,100.0,65.37,2.27,0.0,0.0
-PAL Airlines,PVL SPSC Update 10/7/2026,2026-10-08,191,100.0,78.01,5.76,0.0,0.0
-PAL Airlines,PVL SPSC Update 9/23/2026,2026-09-23,48,100.0,81.25,4.17,0.0,0.0
-ALPA National,R&I: Nat R&I Cmt Fin Wellness Members Survey-US,2026-09-30,62773,99.98,54.42,3.65,0.02,0.06
-Delta,RCC Report - October 2026,2026-10-06,17074,99.98,68.8,13.9,0.02,0.01
-FedEx Express,Safety Committee Message - 10/1/26,2026-10-01,4786,100.0,73.84,0.31,0.0,0.02
-FedEx Express,Safety Committee Message - 10/2/26,2026-10-02,4807,99.98,73.55,0.46,0.02,0.02
-Delta,Sarasota MEC PUB Event Email,2026-10-05,290,100.0,71.72,6.21,0.0,0.0
-Sun Country,SCA - AFW TDY Hotel Update,2026-10-08,705,100.0,72.77,3.97,0.0,0.0
-Sun Country,SCA - Clear You Cache,2026-10-11,712,100.0,74.58,1.97,0.0,0.0
-Sun Country,SCA - Hotel Committee Update 261002,2026-10-02,706,100.0,78.19,7.65,0.0,0.0
-Sun Country,SCA - Hotel Committee Update PLC,2026-09-25,706,100.0,77.9,0.99,0.0,0.0
-Sun Country,SCA - MEC Update September 21 2026,2026-09-22,709,99.86,78.95,7.2,0.14,0.0
-Sun Country,SCA - MEC Update SORT Trips/Schedule Changes,2026-09-30,706,100.0,73.94,1.98,0.0,0.0
-Sun Country,SCA - November Bidding 2026,2026-10-07,704,100.0,77.84,1.85,0.0,0.0
-Sun Country,SCA - Sept 24 Update,2026-09-24,708,100.0,74.15,3.39,0.0,0.0
-Sun Country,SCA Alert Meeting Cancelled – Tuesday October 20,2026-10-19,712,100.0,70.65,1.26,0.0,0.14
-Sun Country,SCA MEC Update: October 20 2026,2026-10-20,711,100.0,69.06,2.95,0.0,0.0
-Sun Country,SCA MEC Update: OCTOBER 6 2026,2026-10-06,705,100.0,77.87,1.56,0.0,0.0
-Sun Country,SCA Update 100726,2026-10-07,705,100.0,78.44,0.85,0.0,0.0
-Delta,Scheduling Alert 26_03_ARCOS_Update,2026-09-29,17028,99.99,76.62,0.45,0.01,0.01
-FedEx Express,Security Committee Message - 10/19/26,2026-10-19,4763,99.98,70.31,4.16,0.02,0.0
-FedEx Express,Security Committee Message - 9/25/26,2026-09-25,4789,100.0,75.8,1.4,0.0,0.0
-United Airlines,Security Update September 21 2026 - CMAP,2026-09-21,18038,99.97,78.03,12.63,0.03,0.03
-Hawaiian,Security: CMAP Transition Update,2026-10-02,1203,100.0,78.72,1.25,0.0,0.0
-Spirit,SPA Custodian Update -- September 22 2026,2026-09-22,2034,100.0,83.14,1.67,0.0,0.05
-PAL Aerospace,SPR12-Filing Your Work-Related Expenses,2026-10-02,58,100.0,55.17,3.45,0.0,0.0
-PAL Aerospace,SPR13-Contract Negotiations + You,2026-10-16,58,100.0,58.62,0.0,0.0,0.0
-Air Transat,TSC CASC Mise à jour / Update - 10/18/26,2026-10-18,782,99.87,80.92,4.74,0.13,0.0
-Air Transat,TSC Mise à jour / Update - 09/25/26,2026-09-25,782,99.74,81.54,1.92,0.26,0.0
-Air Transat,TSC Mise à jour / Update - 10/02/26,2026-10-02,781,100.0,81.05,1.54,0.0,0.0
-Air Transat,TSC Mise à jour / Update - 10/09/26,2026-10-09,783,100.0,82.5,5.87,0.0,0.0
-Air Transat,TSC Mise à jour / Update - 10/16/26,2026-10-16,781,99.87,79.23,16.15,0.13,0.0
-Alaska Airlines,V3 - 123.45: Negotiations Status Update,2026-10-09,4428,99.98,77.03,1.51,0.02,0.02
-West Jet Encore,WEN MEC 9/24/26,2026-09-24,455,100.0,73.63,1.32,0.0,0.0
-West Jet Encore,WEN MEC Update 10/14/2026,2026-10-14,452,100.0,40.04,1.99,0.0,0.0
-West Jet Encore,WEN MEC Update 10/17/2026,2026-10-17,461,100.0,72.45,1.3,0.0,0.0
-West Jet Encore,WEN MEC Update 10/19/26,2026-10-19,462,100.0,71.0,0.87,0.0,0.0
-West Jet Encore,WEN MEC Update 10/3/2026,2026-10-04,453,100.0,75.5,1.77,0.0,0.0
-West Jet Encore,WEN Safety Committee Update 9/22/26,2026-09-22,456,100.0,72.15,1.1,0.0,0.0
-West Jet Airlines,WJA MEC Special Update 9/23/26,2026-09-23,2335,100.0,79.66,0.99,0.0,0.0
-West Jet Airlines,WJA MEC Update 10/19/2026,2026-10-19,2370,99.92,72.34,3.46,0.08,0.0
+PAL Airlines,PVL SPSC Update 10/7/2026,2026-10-08,191,100.0,78.53,5.76,0.0,0.0
+Hawaiian,R&I Q4 Newsletter: Open Enrollment 2027,2026-10-28,1201,100.0,78.1,12.66,0.0,0.0
+Alaska Airlines,R&I Update 11-4-26,2026-11-05,3185,100.0,73.06,11.49,0.0,0.0
+ALPA National,R&I: Nat R&I Cmt Fin Wellness Mbrs Survey-US (LC),2026-10-22,62646,99.98,52.12,2.26,0.02,0.07
+Delta,R&I_Update_26_03_Wheres_My_Money,2026-11-03,17234,99.96,71.1,2.71,0.04,0.0
+Delta,RCC Report - November 2026,2026-11-09,17277,99.97,65.79,10.87,0.03,0.01
+Delta,RCC Report - October 2026,2026-10-06,17074,99.98,69.65,13.99,0.02,0.01
+Delta,Road to the TA 26-07_Retirement,2026-11-10,17272,99.97,71.08,0.94,0.03,0.01
+FedEx Express,Safety Committee Message - 10/2/26,2026-10-02,4806,99.98,74.26,0.44,0.02,0.02
+FedEx Express,Safety Matters - 11/4/26,2026-11-05,4767,100.0,68.6,1.28,0.0,0.02
+Delta,Sarasota MEC PUB Event Email,2026-11-09,681,100.0,66.81,4.7,0.0,0.0
+Sun Country,SCA - AFW TDY Hotel Update,2026-10-08,705,100.0,73.9,4.26,0.0,0.0
+Sun Country,SCA - APC November 5 2026,2026-11-05,712,100.0,72.05,17.98,0.0,0.0
+Sun Country,SCA - Capt. Mike Heath Funeral Arrangements,2026-11-10,715,99.86,74.51,14.01,0.14,0.0
+Sun Country,SCA - CIRP Support Available,2026-11-04,711,100.0,74.68,0.84,0.0,0.0
+Sun Country,SCA - Clear You Cache,2026-10-11,712,100.0,75.84,1.97,0.0,0.0
+Sun Country,SCA - GA Election Day Reminder,2026-10-28,714,100.0,71.29,2.1,0.0,0.0
+Sun Country,SCA - Hotel Committee Update 261002,2026-10-02,706,100.0,78.47,7.65,0.0,0.0
+Sun Country,SCA - In Memoriam Michael Heath,2026-11-02,711,100.0,78.34,2.25,0.0,0.0
+Sun Country,SCA - November Bidding 2026,2026-10-07,704,100.0,78.27,1.85,0.0,0.0
+Sun Country,SCA - PBS December Newsletter,2026-11-08,716,99.86,77.34,1.68,0.14,0.0
+Sun Country,SCA - TDY 261103,2026-11-03,711,100.0,76.79,1.41,0.0,0.0
+Sun Country,SCA Alert Meeting Cancelled – Tuesday October 20,2026-10-19,712,100.0,73.6,1.26,0.0,0.14
+Sun Country,SCA MEC Update November 3 2026,2026-11-03,712,100.0,77.67,5.2,0.0,0.0
+Sun Country,SCA MEC Update: October 20 2026,2026-10-20,711,100.0,76.79,3.66,0.0,0.0
+Sun Country,SCA MEC Update: OCTOBER 6 2026,2026-10-06,705,100.0,78.44,1.56,0.0,0.0
+Sun Country,SCA Negotiator Notepad 261030,2026-10-30,711,100.0,66.1,1.27,0.0,0.0
+Sun Country,SCA Update 100726,2026-10-07,705,100.0,79.29,0.85,0.0,0.0
+United Airlines,Security & CASC Update: Afghanistan Flying,2026-10-28,18171,99.97,71.53,0.72,0.03,0.03
+FedEx Express,Security Committee Message - 10/19/26,2026-10-19,4763,99.98,74.3,4.49,0.02,0.02
+Hawaiian,Security: CMAP Transition Update,2026-10-02,1201,100.0,79.1,1.08,0.0,0.0
+Spirit,SPA Custodian Update -- November 9 2026,2026-11-09,2025,99.9,71.77,0.74,0.1,0.0
+PAL Aerospace,SPR MEC Update 11/6/2026,2026-11-06,156,100.0,57.69,2.56,0.0,0.0
+PAL Aerospace,SPR13-Contract Negotiations + You,2026-11-07,60,100.0,68.33,0.0,0.0,0.0
+PAL Aerospace,SPR14-Explore ALPA Committees,2026-10-30,58,100.0,60.34,0.0,0.0,0.0
+Delta,Training PUB - Wednesday Nov 11 2026,2026-11-10,3618,99.92,63.15,0.25,0.08,0.0
+Air Transat,TSC CASC Mise à jour / Update - 10/18/26,2026-10-18,782,99.87,83.35,5.12,0.13,0.0
+Air Transat,TSC Mise à jour / Update - 10/02/26,2026-10-02,781,100.0,81.56,1.54,0.0,0.0
+Air Transat,TSC Mise à jour / Update - 10/09/26,2026-10-09,783,100.0,83.65,5.87,0.0,0.0
+Air Transat,TSC Mise à jour / Update - 10/16/26,2026-10-16,781,99.87,81.67,17.05,0.13,0.0
+Air Transat,TSC Mise à jour / Update - 10/23/26,2026-10-23,783,99.87,81.33,1.79,0.13,0.0
+Air Transat,TSC Mise à jour / Update - 10/30/26,2026-10-30,787,100.0,84.24,10.42,0.0,0.0
+Air Transat,TSC Mise à jour / Update - 11/06/26,2026-11-06,788,99.87,83.74,6.1,0.13,0.0
+Air Transat,TSC Special Transmission - 10/22/2026,2026-10-22,786,99.87,80.38,4.84,0.13,0.0
+Alaska Airlines,V3 - 123.45: Negotiations Status Update,2026-10-09,4428,99.98,78.0,1.51,0.02,0.02
+United Airlines,Veterans Day 2026,2026-11-11,18226,99.98,56.19,0.43,0.02,0.0
+Alaska Airlines,Veterans Day message 2026,2026-11-11,3258,100.0,55.68,0.28,0.0,0.03
+Wasaya,Wasaya MEC Update,2026-11-02,185,100.0,60.54,1.08,0.0,0.54
+West Jet Encore,WEN MEC Update 10/14/2026,2026-10-14,452,100.0,42.48,1.99,0.0,0.0
+West Jet Encore,WEN MEC Update 10/17/2026,2026-10-17,461,100.0,75.7,1.3,0.0,0.22
+West Jet Encore,WEN MEC Update 10/19/26,2026-10-19,462,100.0,73.81,0.87,0.0,0.22
+West Jet Encore,WEN MEC Update 10/3/2026,2026-10-04,453,100.0,76.16,1.77,0.0,0.22
+West Jet Encore,WEN MEC Update 11/02/2026,2026-11-02,460,100.0,75.0,1.3,0.0,0.0
+West Jet Encore,WEN MEC Update 11/11/26,2026-11-11,453,100.0,67.11,1.32,0.0,0.0
+West Jet Encore,WEN MEC Update 11/7/2026,2026-11-07,453,100.0,74.39,1.1,0.0,0.0
+West Jet Encore,WEN MEC Update 11/9/26,2026-11-09,453,100.0,72.41,3.53,0.0,0.0
+West Jet Encore,WEN MEC Update Nov 2 2026,2026-11-02,460,100.0,72.83,1.3,0.0,0.0
+Western Global (Custodianship),WGN MEC UPDATE 10/24/2026,2026-10-24,183,99.45,72.53,1.65,0.55,0.0
+West Jet Airlines,WJA MEC Update 10/19/2026,2026-10-19,2370,99.92,75.51,3.89,0.08,0.0
+West Jet Airlines,WJA Negotiating Update 11/10/26,2026-11-10,2370,100.0,76.67,6.37,0.0,0.0
+West Jet Airlines,WJA Negotiating Update 11/2/26,2026-11-02,2363,100.0,80.28,0.68,0.0,0.0
+West Jet Airlines,WJA OHS Update,2026-11-04,2371,100.0,70.9,0.84,0.0,0.0
 Wasaya,WSG MEC UPDATE 10/02/2026,2026-10-05,183,100.0,61.75,1.64,0.0,0.0
-Wasaya,WSG MEC UPDATE 10/07/2026,2026-10-07,182,100.0,63.74,8.79,0.0,0.0
-Wasaya,WSG MEC UPDATE 10/09/2026,2026-10-09,182,100.0,52.2,0.0,0.0,0.0
+Wasaya,WSG MEC UPDATE 10/07/2026,2026-10-07,182,100.0,64.29,8.79,0.0,0.0
+Wasaya,WSG MEC UPDATE 10/09/2026,2026-10-09,182,100.0,54.4,0.0,0.0,0.0
+Wasaya,WSG MEC UPDATE 10/21/2026,2026-10-21,182,100.0,43.41,3.3,0.0,0.0
+Wasaya,WSG MEC UPDATE 11/10/2026,2026-11-10,185,100.0,57.84,2.7,0.0,0.0
+Wasaya,WSG MEC Update 11/4/26,2026-11-05,182,100.0,60.99,1.1,0.0,0.0
+Wasaya,WSG MEC UPDATE 11/5/2026,2026-11-06,183,100.0,59.56,3.28,0.0,0.0
